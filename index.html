@@ -1,0 +1,2004 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>భారత రాజ్యాంగం & రాజకీయ శాస్త్రం - AP SI పరీక్ష నోట్స్</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #FF6B1A;
+    --deep-saffron: #E85D04;
+    --white: #FFFBF5;
+    --green: #1A7A3A;
+    --deep-green: #0F5C2A;
+    --navy: #0D1B3E;
+    --gold: #FFD700;
+    --light-gold: #FFF3CD;
+    --chakra-blue: #1A4A8A;
+    --text-dark: #1A1A2E;
+    --text-mid: #3D3D5C;
+    --card-bg: #FFFFFF;
+    --accent-pink: #FF4D6D;
+    --accent-teal: #0F9B8E;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans Telugu', sans-serif;
+    background: var(--navy);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* HEADER */
+  .hero {
+    background: linear-gradient(135deg, #0D1B3E 0%, #1A2E6E 40%, #0D3B2E 100%);
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(ellipse at 30% 50%, rgba(255,107,26,0.15) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 50%, rgba(26,122,58,0.15) 0%, transparent 60%);
+    animation: rotateBg 20s linear infinite;
+  }
+  @keyframes rotateBg { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+
+  .tricolor-bar {
+    display: flex;
+    height: 8px;
+  }
+  .tricolor-bar span {
+    flex: 1;
+  }
+  .tricolor-bar .c1 { background: #FF6B1A; }
+  .tricolor-bar .c2 { background: #FFFFFF; }
+  .tricolor-bar .c3 { background: #1A7A3A; }
+
+  .hero-inner {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 40px 20px 50px;
+  }
+
+  .ashoka-chakra {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    animation: spin 10s linear infinite;
+    filter: drop-shadow(0 0 20px rgba(255,215,0,0.6));
+  }
+  @keyframes spin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+
+  .hero h1 {
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 800;
+    color: #FFFFFF;
+    text-shadow: 0 0 30px rgba(255,107,26,0.5);
+    line-height: 1.3;
+    margin-bottom: 10px;
+  }
+  .hero h1 span { color: var(--gold); }
+
+  .hero-sub {
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 20px;
+  }
+
+  .badge-row {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  .badge {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,215,0,0.4);
+    color: var(--gold);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+  }
+
+  /* SEARCH BAR */
+  .search-section {
+    background: linear-gradient(135deg, #FF6B1A, #E85D04);
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  }
+  .search-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  .search-input {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-size: 0.95rem;
+    background: rgba(255,255,255,0.95);
+    color: var(--text-dark);
+    outline: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+  .search-input::placeholder { color: #999; }
+
+  /* NAV TABS */
+  .nav-tabs {
+    background: var(--navy);
+    padding: 0;
+    overflow-x: auto;
+    white-space: nowrap;
+    border-bottom: 2px solid rgba(255,107,26,0.3);
+    scrollbar-width: none;
+  }
+  .nav-tabs::-webkit-scrollbar { display: none; }
+  .nav-tabs-inner {
+    display: inline-flex;
+    padding: 0 20px;
+  }
+  .tab-btn {
+    background: none;
+    border: none;
+    color: rgba(255,255,255,0.6);
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 14px 18px;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+  }
+  .tab-btn:hover { color: var(--gold); }
+  .tab-btn.active {
+    color: var(--saffron);
+    border-bottom-color: var(--saffron);
+  }
+
+  /* PROGRESS */
+  .progress-bar-container {
+    background: rgba(255,255,255,0.1);
+    height: 6px;
+    border-radius: 3px;
+    margin: 8px 0 0;
+    overflow: hidden;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--gold), var(--saffron));
+    border-radius: 3px;
+    transition: width 0.5s ease;
+    width: 0%;
+  }
+
+  /* MAIN LAYOUT */
+  .main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+  }
+
+  /* SECTION */
+  .section-panel {
+    display: none;
+    animation: fadeInUp 0.4s ease;
+  }
+  .section-panel.active { display: block; }
+  @keyframes fadeInUp {
+    from { opacity:0; transform: translateY(20px); }
+    to { opacity:1; transform: translateY(0); }
+  }
+
+  /* TOPIC CARDS */
+  .topic-card {
+    background: var(--card-bg);
+    border-radius: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-left: 5px solid var(--saffron);
+  }
+  .topic-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+  }
+  .topic-card.green { border-left-color: var(--green); }
+  .topic-card.blue { border-left-color: var(--chakra-blue); }
+  .topic-card.gold { border-left-color: #DAA520; }
+  .topic-card.pink { border-left-color: var(--accent-pink); }
+  .topic-card.teal { border-left-color: var(--accent-teal); }
+
+  .card-header {
+    padding: 18px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    background: linear-gradient(135deg, #FFFBF5, #FFF8EE);
+  }
+  .card-header:hover { background: linear-gradient(135deg, #FFF3CD, #FFE8CC); }
+
+  .card-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .card-title .icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+  }
+  .icon-saffron { background: rgba(255,107,26,0.15); }
+  .icon-green { background: rgba(26,122,58,0.15); }
+  .icon-blue { background: rgba(26,74,138,0.15); }
+
+  .card-toggle {
+    font-size: 1.2rem;
+    color: var(--saffron);
+    transition: transform 0.3s;
+    font-weight: bold;
+  }
+  .card-toggle.open { transform: rotate(180deg); }
+
+  .card-body {
+    padding: 0 22px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, padding 0.3s;
+  }
+  .card-body.open {
+    max-height: 5000px;
+    padding: 0 22px 22px;
+  }
+
+  /* CONTENT ELEMENTS */
+  .info-box {
+    background: linear-gradient(135deg, #EFF8FF, #E0F0FF);
+    border-left: 4px solid var(--chakra-blue);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 14px 0;
+  }
+  .info-box.warning {
+    background: linear-gradient(135deg, #FFF8E1, #FFF3CD);
+    border-left-color: #DAA520;
+  }
+  .info-box.success {
+    background: linear-gradient(135deg, #E8F5E9, #DCEDC8);
+    border-left-color: var(--green);
+  }
+  .info-box.danger {
+    background: linear-gradient(135deg, #FFF0F0, #FFE0E0);
+    border-left-color: var(--accent-pink);
+  }
+
+  .info-box h4 {
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: var(--navy);
+  }
+
+  .facts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+    margin: 14px 0;
+  }
+  .fact-item {
+    background: linear-gradient(135deg, #F8F9FF, #EEF2FF);
+    border-radius: 10px;
+    padding: 12px 14px;
+    border: 1px solid rgba(26,74,138,0.1);
+  }
+  .fact-label {
+    font-size: 0.75rem;
+    color: #666;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+  }
+  .fact-value {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .highlight-tag {
+    display: inline-block;
+    background: rgba(255,107,26,0.12);
+    color: var(--deep-saffron);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin: 2px;
+  }
+  .highlight-tag.blue {
+    background: rgba(26,74,138,0.12);
+    color: var(--chakra-blue);
+  }
+  .highlight-tag.green {
+    background: rgba(26,122,58,0.12);
+    color: var(--deep-green);
+  }
+
+  .telugu-list {
+    padding-left: 0;
+    list-style: none;
+    margin: 10px 0;
+  }
+  .telugu-list li {
+    padding: 8px 0 8px 28px;
+    position: relative;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: var(--text-dark);
+  }
+  .telugu-list li:last-child { border-bottom: none; }
+  .telugu-list li::before {
+    content: '▶';
+    position: absolute;
+    left: 0;
+    color: var(--saffron);
+    font-size: 0.7rem;
+    top: 11px;
+  }
+
+  .numbered-list {
+    counter-reset: item;
+    padding-left: 0;
+    list-style: none;
+  }
+  .numbered-list li {
+    padding: 8px 0 8px 42px;
+    position: relative;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    font-size: 0.92rem;
+    line-height: 1.6;
+    counter-increment: item;
+  }
+  .numbered-list li::before {
+    content: counter(item);
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 26px;
+    height: 26px;
+    background: var(--saffron);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+
+  .article-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 0.88rem;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  }
+  .article-table th {
+    background: linear-gradient(135deg, var(--navy), var(--chakra-blue));
+    color: white;
+    padding: 12px 14px;
+    text-align: left;
+    font-weight: 700;
+  }
+  .article-table td {
+    padding: 10px 14px;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .article-table tr:nth-child(even) td { background: #F8F9FF; }
+  .article-table tr:hover td { background: #EFF8FF; }
+
+  .exam-tip {
+    background: linear-gradient(135deg, #FFF9C4, #FFFDE7);
+    border: 2px dashed #DAA520;
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    position: relative;
+  }
+  .exam-tip::before {
+    content: '💡 పరీక్ష చిట్కా';
+    display: block;
+    font-weight: 800;
+    color: #8B6914;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+  }
+
+  .important-note {
+    background: linear-gradient(135deg, #FFE4E4, #FFF0F0);
+    border: 2px solid #FF4D6D;
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin: 14px 0;
+  }
+  .important-note::before {
+    content: '⭐ ముఖ్యమైన విషయం';
+    display: block;
+    font-weight: 800;
+    color: var(--accent-pink);
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+  }
+
+  .section-heading {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--navy);
+    margin: 18px 0 10px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid rgba(255,107,26,0.3);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* QUIZ SECTION */
+  .quiz-btn {
+    background: linear-gradient(135deg, var(--saffron), var(--deep-saffron));
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 4px 15px rgba(255,107,26,0.4);
+  }
+  .quiz-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255,107,26,0.5);
+  }
+
+  .quiz-container {
+    background: linear-gradient(135deg, #0D1B3E, #1A2E6E);
+    border-radius: 16px;
+    padding: 24px;
+    margin: 20px 0;
+    color: white;
+  }
+  .quiz-question {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--gold);
+    line-height: 1.5;
+  }
+  .quiz-options {
+    display: grid;
+    gap: 10px;
+  }
+  .quiz-option {
+    background: rgba(255,255,255,0.08);
+    border: 2px solid rgba(255,255,255,0.15);
+    border-radius: 10px;
+    padding: 12px 16px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'Noto Sans Telugu', sans-serif;
+    font-size: 0.9rem;
+    color: white;
+    text-align: left;
+  }
+  .quiz-option:hover { background: rgba(255,255,255,0.15); border-color: var(--gold); }
+  .quiz-option.correct { background: rgba(26,122,58,0.4); border-color: #4CAF50; }
+  .quiz-option.wrong { background: rgba(255,77,109,0.3); border-color: var(--accent-pink); }
+  .quiz-result { margin-top: 12px; font-weight: 700; padding: 10px; border-radius: 8px; }
+
+  /* PROGRESS TRACKER */
+  .progress-section {
+    background: linear-gradient(135deg, var(--navy), #1A2E6E);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    color: white;
+  }
+  .progress-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .progress-item {
+    background: rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 2px solid transparent;
+  }
+  .progress-item:hover { background: rgba(255,255,255,0.15); }
+  .progress-item.done { border-color: #4CAF50; background: rgba(26,122,58,0.2); }
+  .progress-item .pname { font-size: 0.8rem; margin-bottom: 6px; }
+  .progress-item .pcheck { font-size: 1.5rem; }
+
+  /* FLOATING SCROLL TOP */
+  .scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--saffron), var(--deep-saffron));
+    color: white;
+    border: none;
+    font-size: 1.3rem;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(255,107,26,0.5);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 200;
+    transition: transform 0.2s;
+  }
+  .scroll-top:hover { transform: scale(1.1); }
+  .scroll-top.visible { display: flex; }
+
+  /* RESPONSIVE */
+  @media (max-width: 600px) {
+    .facts-grid { grid-template-columns: 1fr 1fr; }
+    .hero h1 { font-size: 1.5rem; }
+    .article-table { font-size: 0.78rem; }
+    .article-table th, .article-table td { padding: 8px 10px; }
+  }
+
+  /* SEARCH HIGHLIGHT */
+  .search-highlight {
+    background: rgba(255,215,0,0.4);
+    border-radius: 3px;
+    padding: 1px 2px;
+  }
+
+  .no-results {
+    text-align: center;
+    padding: 40px;
+    color: rgba(255,255,255,0.6);
+    font-size: 1.1rem;
+  }
+
+  /* Chapter index */
+  .chapter-index {
+    background: var(--card-bg);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+  .chapter-index h3 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--navy);
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(255,107,26,0.3);
+  }
+  .chapter-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .chapter-link {
+    background: rgba(255,107,26,0.1);
+    color: var(--deep-saffron);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .chapter-link:hover {
+    background: var(--saffron);
+    color: white;
+    transform: translateY(-2px);
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="tricolor-bar">
+    <span class="c1"></span><span class="c2"></span><span class="c3"></span>
+  </div>
+  <div class="hero-inner">
+    <svg class="ashoka-chakra" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="3"/>
+      <circle cx="50" cy="50" r="6" fill="#FFD700"/>
+      <circle cx="50" cy="50" r="40" fill="none" stroke="#FFD700" stroke-width="1"/>
+      <g stroke="#FFD700" stroke-width="1.5">
+        <line x1="50" y1="10" x2="50" y2="20"/>
+        <line x1="50" y1="80" x2="50" y2="90"/>
+        <line x1="10" y1="50" x2="20" y2="50"/>
+        <line x1="80" y1="50" x2="90" y2="50"/>
+        <line x1="21.7" y1="21.7" x2="28.8" y2="28.8"/>
+        <line x1="71.2" y1="71.2" x2="78.3" y2="78.3"/>
+        <line x1="78.3" y1="21.7" x2="71.2" y2="28.8"/>
+        <line x1="28.8" y1="71.2" x2="21.7" y2="78.3"/>
+        <line x1="50" y1="10" x2="55" y2="20"/><line x1="45" y1="80" x2="50" y2="90"/>
+        <line x1="86.6" y1="25" x2="78" y2="30"/>
+        <line x1="22" y1="70" x2="13.4" y2="75"/>
+        <line x1="86.6" y1="75" x2="78" y2="70"/>
+        <line x1="22" y1="30" x2="13.4" y2="25"/>
+        <line x1="75" y1="13.4" x2="70" y2="22"/>
+        <line x1="30" y1="78" x2="25" y2="86.6"/>
+        <line x1="25" y1="13.4" x2="30" y2="22"/>
+        <line x1="70" y1="78" x2="75" y2="86.6"/>
+        <line x1="55" y1="10" x2="55" y2="20"/>
+        <line x1="45" y1="10" x2="45" y2="20"/>
+        <line x1="55" y1="80" x2="55" y2="90"/>
+        <line x1="80" y1="45" x2="90" y2="45"/>
+        <line x1="80" y1="55" x2="90" y2="55"/>
+        <line x1="10" y1="45" x2="20" y2="45"/>
+        <line x1="10" y1="55" x2="20" y2="55"/>
+      </g>
+    </svg>
+    <h1>భారత <span>రాజ్యాంగం</span> & రాజకీయ శాస్త్రం</h1>
+    <p class="hero-sub">AP Sub-Inspector పరీక్ష కోసం సంపూర్ణ అధ్యయన సామగ్రి 2024-25</p>
+    <div class="badge-row">
+      <span class="badge">📚 సంపూర్ణ నోట్స్</span>
+      <span class="badge">🎯 100% సిలబస్ కవరేజ్</span>
+      <span class="badge">💡 పరీక్ష చిట్కాలు</span>
+      <span class="badge">✅ తాజా అప్‌డేట్స్</span>
+      <span class="badge">🧪 ప్రాక్టీస్ క్విజ్</span>
+    </div>
+  </div>
+</div>
+
+<!-- SEARCH -->
+<div class="search-section">
+  <div class="search-inner">
+    <input type="text" class="search-input" id="searchInput" placeholder="🔍 విషయం వెతకండి... (రాజ్యాంగం, ఆర్టికల్, మంత్రి..." oninput="handleSearch(this.value)">
+  </div>
+</div>
+
+<!-- NAV TABS -->
+<div class="nav-tabs">
+  <div class="nav-tabs-inner">
+    <button class="tab-btn active" onclick="showTab('tab1',this)">🏛️ పరిచయం</button>
+    <button class="tab-btn" onclick="showTab('tab2',this)">📜 ప్రాథమిక హక్కులు</button>
+    <button class="tab-btn" onclick="showTab('tab3',this)">⚖️ నిర్దేశక సూత్రాలు</button>
+    <button class="tab-btn" onclick="showTab('tab4',this)">🏛️ కేంద్ర ప్రభుత్వం</button>
+    <button class="tab-btn" onclick="showTab('tab5',this)">🏠 రాష్ట్ర ప్రభుత్వం</button>
+    <button class="tab-btn" onclick="showTab('tab6',this)">⚖️ న్యాయవ్యవస్థ</button>
+    <button class="tab-btn" onclick="showTab('tab7',this)">🗳️ ఎన్నికలు</button>
+    <button class="tab-btn" onclick="showTab('tab8',this)">🔧 సవరణలు</button>
+    <button class="tab-btn" onclick="showTab('tab9',this)">📋 సిలబస్ Quiz</button>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="main-container" id="mainContent">
+
+  <!-- ============ TAB 1: INTRODUCTION ============ -->
+  <div id="tab1" class="section-panel active">
+
+    <div class="progress-section">
+      <h3 style="color:var(--gold);font-size:1.1rem;margin-bottom:6px;">📊 మీ చదివిన అంశాలు ట్రాక్ చేయండి</h3>
+      <p style="font-size:0.85rem;opacity:0.7;margin-bottom:12px;">క్లిక్ చేసి చదివిన అంశాలు మార్క్ చేయండి</p>
+      <div class="progress-grid" id="progressGrid">
+        <div class="progress-item" onclick="toggleProgress(this,'p1')" data-id="p1"><div class="pcheck">☐</div><div class="pname">పరిచయం</div></div>
+        <div class="progress-item" onclick="toggleProgress(this,'p2')" data-id="p2"><div class="pcheck">☐</div><div class="pname">ప్రాథమిక హక్కులు</div></div>
+        <div class="progress-item" onclick="toggleProgress(this,'p3')" data-id="p3"><div class="pcheck">☐</div><div class="pname">నిర్దేశక సూత్రాలు</div></div>
+        <div class="progress-item" onclick="toggleProgress(this,'p4')" data-id="p4"><div class="pcheck">☐</div><div class="pname">కేంద్ర ప్రభుత్వం</div></div>
+        <div class="progress-item" onclick="toggleProgress(this,'p5')" data-id="p5"><div class="pcheck">☐</div><div class="pname">రాష్ట్ర ప్రభుత్వం</div></div>
+        <div class="progress-item" onclick="toggleProgress(this,'p6')" data-id="p6"><div class="pcheck">☐</div><div class="pname">న్యాయవ్యవస్థ</div></div>
+        <div class="progress-item" onclick="toggleProgress(this,'p7')" data-id="p7"><div class="pcheck">☐</div><div class="pname">ఎన్నికలు</div></div>
+        <div class="progress-item" onclick="toggleProgress(this,'p8')" data-id="p8"><div class="pcheck">☐</div><div class="pname">సవరణలు</div></div>
+      </div>
+      <div class="progress-bar-container"><div class="progress-bar-fill" id="progressFill"></div></div>
+      <p style="font-size:0.8rem;opacity:0.6;margin-top:6px;" id="progressText">0/8 అంశాలు పూర్తయ్యాయి</p>
+    </div>
+
+    <div class="chapter-index">
+      <h3>📋 ఈ విభాగంలోని అంశాలు</h3>
+      <div class="chapter-links">
+        <a class="chapter-link" onclick="openCard('c1')">రాజ్యాంగ చరిత్ర</a>
+        <a class="chapter-link" onclick="openCard('c2')">రాజ్యాంగ లక్షణాలు</a>
+        <a class="chapter-link" onclick="openCard('c3')">ప్రవేశిక (Preamble)</a>
+        <a class="chapter-link" onclick="openCard('c4')">రాజ్యాంగ సభ</a>
+        <a class="chapter-link" onclick="openCard('c5')">భారత్ రాజ్యాంగ ముఖ్య వనరులు</a>
+        <a class="chapter-link" onclick="openCard('c6')">కీలక ఆర్టికల్స్</a>
+        <a class="chapter-link" onclick="openCard('c7')">పౌరసత్వం</a>
+        <a class="chapter-link" onclick="openCard('c8')">కేంద్ర-రాష్ట్ర సంబంధాలు</a>
+      </div>
+    </div>
+
+    <!-- Card 1 -->
+    <div class="topic-card" id="c1">
+      <div class="card-header" onclick="toggleCard('cb1','ct1')">
+        <div class="card-title">
+          <div class="icon icon-saffron">📜</div>
+          భారత రాజ్యాంగ చరిత్ర - సంపూర్ణ వివరణ
+        </div>
+        <div class="card-toggle" id="ct1">▼</div>
+      </div>
+      <div class="card-body" id="cb1">
+        <div class="info-box warning">
+          <h4>⏰ ముఖ్యమైన తేదీలు - పరీక్షలో తప్పకుండా వస్తాయి!</h4>
+          రాజ్యాంగ సభ మొదటి సమావేశం: <strong>డిసెంబర్ 9, 1946</strong> | రాజ్యాంగం ఆమోదం: <strong>నవంబర్ 26, 1949</strong> | రాజ్యాంగం అమలు: <strong>జనవరి 26, 1950</strong>
+        </div>
+        <div class="section-heading">🏛️ బ్రిటిష్ కాలంలో భారత రాజ్యాంగ పరిణామం</div>
+        <ul class="telugu-list">
+          <li><strong>1773 - రెగ్యులేటింగ్ యాక్ట్:</strong> భారతదేశంలో ప్రభుత్వ పాలన నియంత్రణకు మొట్టమొదటి చట్టం. కలకత్తా లో సుప్రీం కోర్టు స్థాపన. గవర్నర్ జనరల్ పదవి సృష్టి.</li>
+          <li><strong>1784 - పిట్స్ ఇండియా యాక్ట్:</strong> బోర్డ్ ఆఫ్ కంట్రోల్ స్థాపన. ద్వంద్వ ప్రభుత్వం - బ్రిటిష్ ప్రభుత్వం + కంపెనీ.</li>
+          <li><strong>1813 - చార్టర్ యాక్ట్:</strong> కంపెనీ మత స్వాతంత్రం వ్యాపారం గుత్తాధిపత్యం రద్దు. క్రిస్టియన్ మిషనరీలకు అనుమతి.</li>
+          <li><strong>1833 - చార్టర్ యాక్ట్:</strong> గవర్నర్ జనరల్ పదవి "గవర్నర్ జనరల్ ఆఫ్ ఇండియా"గా మారింది. చైనా వ్యాపార గుత్తాధిపత్యం రద్దు. <strong>మొదటి లా కమిషన్ స్థాపన.</strong></li>
+          <li><strong>1853 - చార్టర్ యాక్ట్:</strong> శాసన సభ, కార్యనిర్వాహక విధులు వేర్వేరుగా. <strong>సివిల్ సర్వీసులకు పోటీ పరీక్షలు</strong> ప్రవేశపెట్టబడ్డాయి.</li>
+          <li><strong>1858 - భారత ప్రభుత్వ చట్టం:</strong> ఈస్ట్ ఇండియా కంపెనీ పాలన ముగింపు. <strong>క్రౌన్ పాలన మొదలు.</strong> సెక్రటరీ ఆఫ్ స్టేట్ పదవి. వైస్రాయ్ పదవి.</li>
+          <li><strong>1861 - ఇండియన్ కౌన్సిల్స్ యాక్ట్:</strong> శాసన మండలిలో భారతీయులను చేర్చింది. హైకోర్టుల స్థాపన.</li>
+          <li><strong>1892 - ఇండియన్ కౌన్సిల్స్ యాక్ట్:</strong> నామినేటెడ్ సభ్యులకు ప్రశ్నలు వేసే హక్కు.</li>
+          <li><strong>1909 - మార్లే-మింటో రిఫార్మ్స్:</strong> <strong>ముస్లింలకు ప్రత్యేక నియోజకవర్గాలు</strong> (మొదటిసారి). ఇంపీరియల్ లెజిస్లేటివ్ కౌన్సిల్ విస్తరణ.</li>
+          <li><strong>1919 - మాంటేగ్యూ-చేమ్స్‌ఫోర్డ్ రిఫార్మ్స్:</strong> <strong>ద్వంద్వ పాలన (Dyarchy)</strong> - రాష్ట్రాలలో బదిలీ విషయాలు (Transferred) + రిజర్వ్డ్ విషయాలు. బైకామరల్ శాసనసభ.</li>
+          <li><strong>1935 - భారత ప్రభుత్వ చట్టం:</strong> అత్యంత సమగ్రమైన చట్టం. <strong>సమాఖ్య వ్యవస్థ ప్రతిపాదన</strong>. మూడు జాబితాలు (కేంద్ర, రాష్ట్ర, ఉమ్మడి). రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా స్థాపన. ఫెడరల్ కోర్టు. <strong>ప్రస్తుత రాజ్యాంగానికి ముఖ్య ప్రేరణ.</strong></li>
+          <li><strong>1947 - భారత స్వాతంత్ర్య చట్టం:</strong> ఆగస్టు 15, 1947 నుండి భారతదేశం స్వతంత్రం. భారత్ + పాకిస్తాన్ రెండు దేశాలు. కేంద్ర శాసనసభ రాజ్యాంగ సభగా పని చేసింది.</li>
+        </ul>
+        <div class="exam-tip">1935 యాక్ట్ "భారత రాజ్యాంగానికి మేగ్నా కార్టా" అంటారు. దాని నుండే ఫెడరల్ వ్యవస్థ, శాసన జాబితాలు, గవర్నర్ పదవి తీసుకున్నారు.</div>
+
+        <div class="section-heading">📅 రాజ్యాంగ సభ నిర్మాణం</div>
+        <div class="facts-grid">
+          <div class="fact-item"><div class="fact-label">మొత్తం సభ్యులు</div><div class="fact-value">389 మంది</div></div>
+          <div class="fact-item"><div class="fact-label">విభజన తర్వాత</div><div class="fact-value">299 మంది</div></div>
+          <div class="fact-item"><div class="fact-label">అధ్యక్షుడు</div><div class="fact-value">డాక్టర్ రాజేంద్ర ప్రసాద్</div></div>
+          <div class="fact-item"><div class="fact-label">ముసాయిదా కమిటీ</div><div class="fact-value">డాక్టర్ బి.ఆర్. అంబేద్కర్</div></div>
+          <div class="fact-item"><div class="fact-label">మొత్తం సమావేశాలు</div><div class="fact-value">11 సెషన్లు</div></div>
+          <div class="fact-item"><div class="fact-label">పూర్తి అవ్వడానికి</div><div class="fact-value">2 సంవత్సరాలు 11 నెలలు 18 రోజులు</div></div>
+          <div class="fact-item"><div class="fact-label">రాజ్యాంగ ముసాయిదా చేసినవారు</div><div class="fact-value">అంబేద్కర్ - "భారత రాజ్యాంగ పిత"</div></div>
+          <div class="fact-item"><div class="fact-label">మొత్తం ఖర్చు</div><div class="fact-value">రూ. 64 లక్షలు</div></div>
+        </div>
+        <div class="important-note">డాక్టర్ బి.ఆర్. అంబేద్కర్‌ను "భారత రాజ్యాంగ శిల్పి" అని, "Father of Indian Constitution" అని అంటారు. ముసాయిదా కమిటీకి అధ్యక్షుడు.</div>
+      </div>
+    </div>
+
+    <!-- Card 2: Features of Constitution -->
+    <div class="topic-card green" id="c2">
+      <div class="card-header" onclick="toggleCard('cb2','ct2')">
+        <div class="card-title">
+          <div class="icon icon-green">⭐</div>
+          భారత రాజ్యాంగ ముఖ్య లక్షణాలు
+        </div>
+        <div class="card-toggle" id="ct2">▼</div>
+      </div>
+      <div class="card-body" id="cb2">
+        <div class="facts-grid">
+          <div class="fact-item"><div class="fact-label">మొత్తం ఆర్టికల్స్ (మొదట్లో)</div><div class="fact-value">395 ఆర్టికల్స్</div></div>
+          <div class="fact-item"><div class="fact-label">ప్రస్తుతం ఆర్టికల్స్</div><div class="fact-value">448+ ఆర్టికల్స్</div></div>
+          <div class="fact-item"><div class="fact-label">మొదట్లో షెడ్యూళ్ళు</div><div class="fact-value">8 షెడ్యూళ్ళు</div></div>
+          <div class="fact-item"><div class="fact-label">ప్రస్తుత షెడ్యూళ్ళు</div><div class="fact-value">12 షెడ్యూళ్ళు</div></div>
+          <div class="fact-item"><div class="fact-label">మొదట్లో భాగాలు</div><div class="fact-value">22 భాగాలు</div></div>
+          <div class="fact-item"><div class="fact-label">ప్రస్తుత భాగాలు</div><div class="fact-value">25 భాగాలు</div></div>
+        </div>
+        <div class="section-heading">🌟 రాజ్యాంగ ప్రత్యేక లక్షణాలు</div>
+        <ul class="numbered-list">
+          <li><strong>లిఖిత రాజ్యాంగం (Written Constitution):</strong> అత్యంత పెద్ద లిఖిత రాజ్యాంగం. బ్రిటన్ రాజ్యాంగం వలె కాకుండా, అమెరికా మాదిరిగా లిఖితంగా ఉంది.</li>
+          <li><strong>సమాఖ్య + ఏకీకృత (Federal + Unitary):</strong> సాధారణ సమయాల్లో సమాఖ్య వ్యవస్థ. అత్యవసర సమయాల్లో ఏకీకృత వ్యవస్థ. "Quasi-Federal" అని పిలుస్తారు.</li>
+          <li><strong>పార్లమెంటరీ ప్రభుత్వం:</strong> బ్రిటన్ నమూనాలో. కార్యనిర్వాహకుడు - పార్లమెంట్‌కు జవాబుదారీ. రాష్ట్రపతి - నామమాత్రపు అధిపతి.</li>
+          <li><strong>సమ్మేళన రాజ్యాంగం (Blend):</strong> అనేక దేశాల రాజ్యాంగాల నుండి తీసుకున్నారు. "Bag of borrowings" అని విమర్శలు.</li>
+          <li><strong>మూలభూత హక్కులు:</strong> భాగం-3 లో పొందుపరచబడ్డాయి. న్యాయస్థానాల ద్వారా అమలు చేయబడతాయి.</li>
+          <li><strong>నిర్దేశక సూత్రాలు (DPSP):</strong> భాగం-4 లో. న్యాయస్థానాల ద్వారా అమలు చేయలేరు. అయర్లాండ్ నుండి తీసుకున్నారు.</li>
+          <li><strong>స్వతంత్ర న్యాయవ్యవస్థ:</strong> సుప్రీం కోర్టు స్వాతంత్రం. న్యాయసమీక్ష (Judicial Review) అధికారం.</li>
+          <li><strong>ప్రాథమిక విధులు:</strong> 42వ సవరణ (1976) లో చేర్చారు. ప్రస్తుతం 11 ప్రాథమిక విధులు (86వ సవరణ ద్వారా 11వది చేర్చారు).</li>
+          <li><strong>ఏకీకృత న్యాయవ్యవస్థ:</strong> ఒకే పిరమిడ్ వ్యవస్థ - సుప్రీం కోర్టు → హైకోర్టులు → జిల్లా కోర్టులు.</li>
+          <li><strong>ఏక పౌరసత్వం (Single Citizenship):</strong> అమెరికా వలె ద్వంద్వ పౌరసత్వం కాదు. అందరూ భారత పౌరులే.</li>
+          <li><strong>అత్యవసర నిబంధనలు:</strong> రాష్ట్రపతి పాలన, జాతీయ అత్యవసర స్థితి నిబంధనలు. జర్మనీ నమూనా.</li>
+        </ul>
+        <div class="exam-tip">పరీక్షలో అడిగే ప్రశ్న: "భారత రాజ్యాంగాన్ని Quasi-Federal అని ఎందుకు పిలుస్తారు?" - సమాఖ్య లక్షణాలు ఉన్నా, కేంద్రం బలంగా ఉండటం వల్ల.</div>
+      </div>
+    </div>
+
+    <!-- Card 3: Preamble -->
+    <div class="topic-card blue" id="c3">
+      <div class="card-header" onclick="toggleCard('cb3','ct3')">
+        <div class="card-title">
+          <div class="icon icon-blue">📖</div>
+          ప్రవేశిక (Preamble) - పూర్తి వివరణ
+        </div>
+        <div class="card-toggle" id="ct3">▼</div>
+      </div>
+      <div class="card-body" id="cb3">
+        <div class="info-box success">
+          <h4>✅ ప్రవేశిక సంపూర్ణ పాఠం (తెలుగులో):</h4>
+          "మేము భారత ప్రజలు, భారతదేశాన్ని ఒక సర్వసత్తాక, సమాజవాద, లౌకిక, ప్రజాస్వామ్య, గణతంత్ర రాజ్యంగా ఏర్పాటు చేయాలని, మరియు దేశ పౌరులందరికీ న్యాయం - సామాజిక, ఆర్థిక, రాజకీయ; స్వాతంత్ర్యం - ఆలోచన, భావ, విశ్వాస, శ్రద్ధ, ఆరాధన; సమానత్వం - హోదా, అవకాశం; మరియు వారందరి మధ్య సౌభ్రాతృత్వాన్ని - వ్యక్తిత్వ గౌరవాన్ని మరియు దేశ ఐక్యత, సమగ్రతను నిర్ధారణ చేయాలని నిర్ణయించుకుని, 1949 నవంబర్ 26వ తేదీన ఈ రాజ్యాంగ సభలో, ఈ రాజ్యాంగాన్ని ఆమోదించి, ఆత్మార్పితం చేసుకుంటున్నాం."
+        </div>
+        <div class="section-heading">🔑 ప్రవేశికలోని కీలక పదాలు</div>
+        <table class="article-table">
+          <thead><tr><th>పదం</th><th>అర్థం</th><th>ఎప్పుడు చేర్చబడింది</th></tr></thead>
+          <tbody>
+            <tr><td><strong>సర్వసత్తాక (Sovereign)</strong></td><td>అంతర్గతంగా మరియు బాహ్యంగా పూర్తి స్వాతంత్రం. విదేశీ శక్తి నుండి స్వేచ్ఛ.</td><td>1950 మూల రాజ్యాంగంలోనే</td></tr>
+            <tr><td><strong>సమాజవాద (Socialist)</strong></td><td>ఉత్పత్తి సాధనాల సాముదాయిక యాజమాన్యం. ఆర్థిక అసమానతలు తగ్గించడం.</td><td>42వ సవరణ 1976</td></tr>
+            <tr><td><strong>లౌకిక (Secular)</strong></td><td>ప్రభుత్వం ఏ మతాన్నీ ప్రత్యేకంగా గుర్తించదు. అన్ని మతాలకు సమాన గౌరవం.</td><td>42వ సవరణ 1976</td></tr>
+            <tr><td><strong>ప్రజాస్వామ్య (Democratic)</strong></td><td>ప్రత్యక్ష ఎన్నికలు, సార్వత్రిక ఓటు హక్కు. ప్రజల ద్వారా ప్రజలకే పాలన.</td><td>1950 మూల రాజ్యాంగంలోనే</td></tr>
+            <tr><td><strong>గణతంత్ర (Republic)</strong></td><td>వంశపారంపర్య అధిపతి లేదు. ఎన్నికైన రాష్ట్రపతి దేశాధిపతి.</td><td>1950 మూల రాజ్యాంగంలోనే</td></tr>
+            <tr><td><strong>న్యాయం (Justice)</strong></td><td>సామాజిక న్యాయం + ఆర్థిక న్యాయం + రాజకీయ న్యాయం</td><td>1950</td></tr>
+            <tr><td><strong>స్వాతంత్రం (Liberty)</strong></td><td>భావ స్వాతంత్రం, విశ్వాస స్వాతంత్రం, ఆరాధన స్వాతంత్రం</td><td>1950</td></tr>
+            <tr><td><strong>సమానత్వం (Equality)</strong></td><td>హోదా సమానత్వం + అవకాశ సమానత్వం</td><td>1950</td></tr>
+            <tr><td><strong>సౌభ్రాతృత్వం (Fraternity)</strong></td><td>జాతీయ ఐక్యత, సమగ్రత. వ్యక్తి గౌరవం.</td><td>1950</td></tr>
+          </tbody>
+        </table>
+        <div class="important-note">42వ సవరణ (1976) - అత్యవసర పాలనలో ఇందిరా గాంధీ ప్రభుత్వం "సమాజవాద" మరియు "లౌకిక" అనే పదాలను ప్రవేశికలో చేర్చింది. దీన్ని "Mini Constitution" అని కూడా అంటారు.</div>
+        <div class="exam-tip">ప్రవేశిక రాజ్యాంగంలో భాగమా? → బెరువారి కేసు (1960) - కాదు అన్నారు. కేశవానంద భారతి కేసు (1973) - రాజ్యాంగంలో భాగమే అన్నారు. కానీ సవరించవచ్చు.</div>
+      </div>
+    </div>
+
+    <!-- Card 4: Schedules -->
+    <div class="topic-card gold" id="c4">
+      <div class="card-header" onclick="toggleCard('cb4','ct4')">
+        <div class="card-title">
+          <div class="icon icon-blue">📋</div>
+          12 షెడ్యూళ్ళు - సంపూర్ణ వివరణ
+        </div>
+        <div class="card-toggle" id="ct4">▼</div>
+      </div>
+      <div class="card-body" id="cb4">
+        <table class="article-table">
+          <thead><tr><th>షెడ్యూల్</th><th>విషయం</th><th>ముఖ్య విషయం</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1వ షెడ్యూల్</strong></td><td>రాష్ట్రాలు మరియు కేంద్రపాలిత ప్రాంతాల జాబితా</td><td>ప్రస్తుతం 28 రాష్ట్రాలు + 8 UT లు</td></tr>
+            <tr><td><strong>2వ షెడ్యూల్</strong></td><td>జీతాలు మరియు అలవెన్సులు</td><td>రాష్ట్రపతి, గవర్నర్, న్యాయమూర్తులు</td></tr>
+            <tr><td><strong>3వ షెడ్యూల్</strong></td><td>ప్రమాణ పత్రాలు (Oath Forms)</td><td>రాష్ట్రపతి, పార్లమెంట్ సభ్యులు, న్యాయమూర్తుల ప్రమాణం</td></tr>
+            <tr><td><strong>4వ షెడ్యూల్</strong></td><td>రాజ్యసభలో రాష్ట్రాల సీట్ల కేటాయింపు</td><td>రాష్ట్రాల జనాభా ఆధారంగా</td></tr>
+            <tr><td><strong>5వ షెడ్యూల్</strong></td><td>షెడ్యూల్డ్ ప్రాంతాలు మరియు తెగల పరిపాలన</td><td>SC/ST సంక్షేమ నిబంధనలు</td></tr>
+            <tr><td><strong>6వ షెడ్యూల్</strong></td><td>అసోం, మేఘాలయ, త్రిపుర, మిజోరాం లో తెగల ప్రాంతాల పరిపాలన</td><td>ఈశాన్య రాష్ట్రాలకు ప్రత్యేక నిబంధనలు</td></tr>
+            <tr><td><strong>7వ షెడ్యూల్</strong></td><td>మూడు జాబితాలు</td><td>కేంద్ర జాబితా (97 అంశాలు), రాష్ట్ర జాబితా (66 అంశాలు), ఉమ్మడి జాబితా (47 అంశాలు)</td></tr>
+            <tr><td><strong>8వ షెడ్యూల్</strong></td><td>అధికారిక భాషలు</td><td>ప్రస్తుతం 22 భాషలు. తెలుగు కూడా ఉంది!</td></tr>
+            <tr><td><strong>9వ షెడ్యూల్</strong></td><td>భూసంస్కరణ మరియు ఇతర చట్టాలు (న్యాయ సమీక్షకు అతీతం)</td><td>1వ సవరణ 1951లో చేర్చారు</td></tr>
+            <tr><td><strong>10వ షెడ్యూల్</strong></td><td>పార్టీ ఫిరాయింపుల నిరోధక చట్టం</td><td>52వ సవరణ 1985లో చేర్చారు</td></tr>
+            <tr><td><strong>11వ షెడ్యూల్</strong></td><td>పంచాయతీ రాజ్ అధికారాలు (29 అంశాలు)</td><td>73వ సవరణ 1992</td></tr>
+            <tr><td><strong>12వ షెడ్యూల్</strong></td><td>నగరపాలక సంస్థల అధికారాలు (18 అంశాలు)</td><td>74వ సవరణ 1992</td></tr>
+          </tbody>
+        </table>
+        <div class="exam-tip">8వ షెడ్యూల్‌లో మొదట్లో 14 భాషలు ఉండేవి. తర్వాత 22 అయ్యాయి. తెలుగు మొదటి నుండే ఉంది!</div>
+      </div>
+    </div>
+
+    <!-- Card 5: Sources -->
+    <div class="topic-card" id="c5">
+      <div class="card-header" onclick="toggleCard('cb5','ct5')">
+        <div class="card-title">
+          <div class="icon icon-saffron">🌍</div>
+          వివిధ దేశాల నుండి తీసుకున్న అంశాలు
+        </div>
+        <div class="card-toggle" id="ct5">▼</div>
+      </div>
+      <div class="card-body" id="cb5">
+        <table class="article-table">
+          <thead><tr><th>దేశం</th><th>తీసుకున్న అంశాలు</th></tr></thead>
+          <tbody>
+            <tr><td><strong>🇬🇧 బ్రిటన్</strong></td><td>పార్లమెంటరీ ప్రజాస్వామ్యం, క్యాబినెట్ పద్ధతి, ఏకీకృత పౌరసత్వం, చట్ట పాలన (Rule of Law), స్పీకర్ పదవి, రిట్ లు</td></tr>
+            <tr><td><strong>🇺🇸 అమెరికా</strong></td><td>ప్రాథమిక హక్కులు, న్యాయ సమీక్ష (Judicial Review), రాష్ట్రపతి అభిశంసన, స్వతంత్ర న్యాయవ్యవస్థ, ఉపరాష్ట్రపతి, ప్రవేశికలోని న్యాయం, స్వాతంత్ర్యం, సమానత్వం</td></tr>
+            <tr><td><strong>🇮🇪 అయర్లాండ్</strong></td><td>నిర్దేశక సూత్రాలు (DPSP), రాజ్యసభలో నామినేటెడ్ సభ్యులు, రాష్ట్రపతి ఎన్నిక పద్ధతి</td></tr>
+            <tr><td><strong>🇦🇺 ఆస్ట్రేలియా</strong></td><td>ఉమ్మడి జాబితా, పార్లమెంట్ సంయుక్త సమావేశం, వ్యాపార స్వాతంత్ర్యం</td></tr>
+            <tr><td><strong>🇩🇪 జర్మనీ (వైమార్)</strong></td><td>అత్యవసర నిబంధనలు, రాజ్యాంగ సవరణ నిబంధనలు</td></tr>
+            <tr><td><strong>🇨🇦 కెనడా</strong></td><td>సమాఖ్య వ్యవస్థ (బలమైన కేంద్రం), అవశిష్ట అధికారాలు కేంద్రానికి, Lieutenant Governor, సుప్రీం కోర్టు పేరు</td></tr>
+            <tr><td><strong>🇿🇦 దక్షిణాఫ్రికా</strong></td><td>రాజ్యాంగ సవరణ పద్ధతి, రాజ్యసభ ఓటింగ్</td></tr>
+            <tr><td><strong>🇷🇺 USSR (సోవియట్)</strong></td><td>ప్రాథమిక విధులు, సమాజవాద ఆదర్శాలు, ప్రణాళికా కమిషన్</td></tr>
+            <tr><td><strong>🇯🇵 జపాన్</strong></td><td>చట్టం ద్వారా ఏర్పడిన విధానం (Procedure established by Law)</td></tr>
+            <tr><td><strong>🇫🇷 ఫ్రాన్స్</strong></td><td>గణతంత్ర వ్యవస్థ, స్వాతంత్ర్యం-సమానత్వం-సౌభ్రాతృత్వం ఆదర్శాలు</td></tr>
+          </tbody>
+        </table>
+        <div class="exam-tip">అత్యంత ఎక్కువగా ప్రభావం చూపిన దేశాలు: భారత ప్రభుత్వ చట్టం 1935 (మొదటి స్థానం), తర్వాత బ్రిటన్, అమెరికా.</div>
+      </div>
+    </div>
+
+    <!-- Card 6: Key Articles -->
+    <div class="topic-card green" id="c6">
+      <div class="card-header" onclick="toggleCard('cb6','ct6')">
+        <div class="card-title">
+          <div class="icon icon-green">📌</div>
+          ముఖ్యమైన ఆర్టికల్స్ - త్వరిత సూచిక
+        </div>
+        <div class="card-toggle" id="ct6">▼</div>
+      </div>
+      <div class="card-body" id="cb6">
+        <table class="article-table">
+          <thead><tr><th>ఆర్టికల్</th><th>విషయం</th><th>ముఖ్య విషయం</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Art. 1</strong></td><td>భారత్ పేరు మరియు స్వభావం</td><td>"India, that is Bharat" - రాష్ట్రాల సమాఖ్య</td></tr>
+            <tr><td><strong>Art. 2</strong></td><td>కొత్త రాష్ట్రాల చేర్పు</td><td>పార్లమెంట్ అధికారం</td></tr>
+            <tr><td><strong>Art. 3</strong></td><td>రాష్ట్రాల ఏర్పాటు, విభజన</td><td>పార్లమెంట్ అధికారం - రాష్ట్ర అభిప్రాయం తప్పనిసరి కాదు</td></tr>
+            <tr><td><strong>Art. 12</strong></td><td>"రాజ్యం" నిర్వచనం</td><td>ప్రాథమిక హక్కుల సందర్భంలో</td></tr>
+            <tr><td><strong>Art. 13</strong></td><td>ప్రాథమిక హక్కులకు విరుద్ధ చట్టాలు చెల్లవు</td><td>న్యాయ సమీక్ష ఆధారం</td></tr>
+            <tr><td><strong>Art. 14</strong></td><td>చట్టం ముందు సమానత్వం</td><td>Right to Equality - హక్కు 1</td></tr>
+            <tr><td><strong>Art. 17</strong></td><td>అంటరానితనం నిర్మూలన</td><td>నేరంగా పరిగణించబడుతుంది</td></tr>
+            <tr><td><strong>Art. 19</strong></td><td>6 స్వాతంత్ర్య హక్కులు</td><td>మాట్లాడే హక్కు, ప్రయాణం, ఆస్తి మొదలైనవి</td></tr>
+            <tr><td><strong>Art. 21</strong></td><td>జీవించే హక్కు</td><td>"జీవితం మరియు వ్యక్తిగత స్వాతంత్ర్యం"</td></tr>
+            <tr><td><strong>Art. 21A</strong></td><td>ఉచిత మరియు నిర్బంధ విద్య</td><td>6-14 సంవత్సరాల పిల్లలకు (86వ సవరణ 2002)</td></tr>
+            <tr><td><strong>Art. 32</strong></td><td>రాజ్యాంగ పరిహారం హక్కు</td><td>"హక్కుల హృదయం" - అంబేద్కర్</td></tr>
+            <tr><td><strong>Art. 44</strong></td><td>ఏకరీతి పౌర స్మృతి</td><td>నిర్దేశక సూత్రం - UCC</td></tr>
+            <tr><td><strong>Art. 51A</strong></td><td>ప్రాథమిక విధులు (11)</td><td>42వ సవరణ 1976</td></tr>
+            <tr><td><strong>Art. 52</strong></td><td>రాష్ట్రపతి</td><td>రాష్ట్రపతి పదవి</td></tr>
+            <tr><td><strong>Art. 63</strong></td><td>ఉపరాష్ట్రపతి</td><td>రాజ్యసభ చైర్మన్</td></tr>
+            <tr><td><strong>Art. 74</strong></td><td>మంత్రి మండలి</td><td>రాష్ట్రపతికి సలహా ఇస్తుంది</td></tr>
+            <tr><td><strong>Art. 79</strong></td><td>పార్లమెంట్</td><td>రాజ్యసభ + లోక్‌సభ + రాష్ట్రపతి</td></tr>
+            <tr><td><strong>Art. 110</strong></td><td>మనీ బిల్లు నిర్వచనం</td><td>లోక్‌సభలో మాత్రమే</td></tr>
+            <tr><td><strong>Art. 123</strong></td><td>రాష్ట్రపతి ఆర్డినెన్స్ అధికారం</td><td>పార్లమెంట్ సెషన్ లేనప్పుడు</td></tr>
+            <tr><td><strong>Art. 143</strong></td><td>సుప్రీం కోర్టు అభిప్రాయం కోసం రాష్ట్రపతి</td><td>సలహా అధికార పరిధి</td></tr>
+            <tr><td><strong>Art. 148</strong></td><td>CAG పదవి</td><td>కంప్ట్రోలర్ & ఆడిటర్ జనరల్</td></tr>
+            <tr><td><strong>Art. 155</strong></td><td>గవర్నర్ నియామకం</td><td>రాష్ట్రపతి నియమిస్తారు</td></tr>
+            <tr><td><strong>Art. 163</strong></td><td>రాష్ట్ర మంత్రి మండలి</td><td>గవర్నర్‌కు సలహా</td></tr>
+            <tr><td><strong>Art. 214</strong></td><td>హైకోర్టు</td><td>ప్రతి రాష్ట్రంలో హైకోర్టు</td></tr>
+            <tr><td><strong>Art. 226</strong></td><td>హైకోర్టు రిట్ అధికారం</td><td>ప్రాథమిక హక్కులు + ఇతరాలు</td></tr>
+            <tr><td><strong>Art. 243</strong></td><td>పంచాయతీ రాజ్</td><td>73వ సవరణ 1992</td></tr>
+            <tr><td><strong>Art. 280</strong></td><td>ఆర్థిక సంఘం</td><td>Finance Commission - 5 సంవత్సరాలకు ఒకసారి</td></tr>
+            <tr><td><strong>Art. 300A</strong></td><td>ఆస్తి హక్కు</td><td>44వ సవరణ తర్వాత - చట్టపరమైన హక్కు మాత్రమే</td></tr>
+            <tr><td><strong>Art. 324</strong></td><td>ఎన్నికల సంఘం</td><td>Election Commission of India</td></tr>
+            <tr><td><strong>Art. 356</strong></td><td>రాష్ట్రపతి పాలన</td><td>President's Rule</td></tr>
+            <tr><td><strong>Art. 360</strong></td><td>ఆర్థిక అత్యవసర స్థితి</td><td>ఇప్పటివరకు ఒక్కసారీ ప్రకటించలేదు</td></tr>
+            <tr><td><strong>Art. 368</strong></td><td>రాజ్యాంగ సవరణ</td><td>పార్లమెంట్ అధికారం</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Card 7: Citizenship -->
+    <div class="topic-card teal" id="c7">
+      <div class="card-header" onclick="toggleCard('cb7','ct7')">
+        <div class="card-title">
+          <div class="icon icon-blue">🪪</div>
+          పౌరసత్వం (Citizenship) - Art. 5-11
+        </div>
+        <div class="card-toggle" id="ct7">▼</div>
+      </div>
+      <div class="card-body" id="cb7">
+        <div class="section-heading">పౌరసత్వం పొందే మార్గాలు</div>
+        <ul class="telugu-list">
+          <li><strong>పుట్టుక ద్వారా (By Birth - Art. 5):</strong> జనవరి 26, 1950 నాటికి భారతదేశంలో పుట్టిన వారు. తల్లిదండ్రులలో ఒకరు భారత పౌరుడైతే (1987 తర్వాత). 2003 తర్వాత - తల్లిదండ్రులు ఇద్దరూ పౌరులు లేదా ఒకరు పౌరుడు + మరొకరు అక్రమంగా వలస రాలేదు.</li>
+          <li><strong>సంతత్యం ద్వారా (By Descent):</strong> తల్లిదండ్రుల్లో ఒకరు జన్మ ద్వారా పౌరుడైతే.</li>
+          <li><strong>రిజిస్ట్రేషన్ ద్వారా:</strong> 7 సంవత్సరాలు నివాసం + దరఖాస్తు.</li>
+          <li><strong>నేచురలైజేషన్ ద్వారా:</strong> 11 సంవత్సరాలు నివాసం (OCI కి 5 సంవత్సరాలు).</li>
+          <li><strong>భూభాగ విలీనం ద్వారా:</strong> కొత్త ప్రాంతం భారత్‌లో చేరినప్పుడు.</li>
+        </ul>
+        <div class="info-box warning">
+          <h4>⚠️ పౌరసత్వం పోవడం:</h4>
+          స్వచ్ఛంద వదులుకోవడం (Renunciation) | విదేశీ పౌరసత్వం తీసుకోవడం (Termination) | ప్రభుత్వం రద్దు చేయడం (Deprivation) - మోసం ద్వారా పొందినా, విదేశీ సైన్యంలో చేరినా
+        </div>
+        <div class="facts-grid">
+          <div class="fact-item"><div class="fact-label">పౌరసత్వ చట్టం</div><div class="fact-value">1955</div></div>
+          <div class="fact-item"><div class="fact-label">CAA చట్టం</div><div class="fact-value">2019 (అమలు 2024)</div></div>
+          <div class="fact-item"><div class="fact-label">OCI కార్డు</div><div class="fact-value">2005 నుండి</div></div>
+          <div class="fact-item"><div class="fact-label">ద్వంద్వ పౌరసత్వం</div><div class="fact-value">భారత్‌లో లేదు</div></div>
+        </div>
+        <div class="exam-tip">CAA 2019 - పాకిస్తాన్, ఆఫ్ఘానిస్తాన్, బంగ్లాదేశ్ నుండి వచ్చిన హిందూ, సిక్కు, బౌద్ధ, జైన, పార్సీ, క్రైస్తవ వలసదారులకు పౌరసత్వం. ముస్లింలు మినహాయించబడ్డారు.</div>
+      </div>
+    </div>
+
+    <!-- Card 8: Centre-State -->
+    <div class="topic-card" id="c8">
+      <div class="card-header" onclick="toggleCard('cb8','ct8')">
+        <div class="card-title">
+          <div class="icon icon-saffron">🔗</div>
+          కేంద్ర-రాష్ట్ర సంబంధాలు (Art. 245-263)
+        </div>
+        <div class="card-toggle" id="ct8">▼</div>
+      </div>
+      <div class="card-body" id="cb8">
+        <div class="section-heading">శాసన సంబంధాలు - 7వ షెడ్యూల్</div>
+        <table class="article-table">
+          <thead><tr><th>జాబితా</th><th>అంశాల సంఖ్య</th><th>ఉదాహరణలు</th><th>అధికారం</th></tr></thead>
+          <tbody>
+            <tr><td><strong>కేంద్ర జాబితా (Union List)</strong></td><td>97 అంశాలు</td><td>రక్షణ, విదేశీ వ్యవహారాలు, అణుశక్తి, రైల్వేలు, కరెన్సీ, బ్యాంకింగ్, పోస్టు</td><td>పార్లమెంట్ మాత్రమే</td></tr>
+            <tr><td><strong>రాష్ట్ర జాబితా (State List)</strong></td><td>66 అంశాలు</td><td>పోలీసు, జైళ్ళు, వ్యవసాయం, భూ హక్కులు, ప్రజారోగ్యం, స్థానిక ప్రభుత్వం</td><td>రాష్ట్ర శాసనసభ</td></tr>
+            <tr><td><strong>ఉమ్మడి జాబితా (Concurrent List)</strong></td><td>47 అంశాలు</td><td>విద్య, అడవులు, వివాహం, వారసత్వం, నేరాలు, నిరోధక నిర్బంధం</td><td>రెండూ చేయగలవు - వివాదంలో కేంద్రం గెలుస్తుంది</td></tr>
+          </tbody>
+        </table>
+        <div class="info-box danger">
+          <h4>⚡ అవశిష్ట అధికారాలు (Residuary Powers - Art. 248):</h4>
+          ఏ జాబితాలోనూ లేని అంశాలపై పార్లమెంట్‌కే అధికారం. ఇది అమెరికా కాదు, కెనడా నమూనా - అక్కడ కూడా కేంద్రానికి అవశిష్ట అధికారాలు.
+        </div>
+        <div class="section-heading">పరిపాలన సంబంధాలు</div>
+        <ul class="telugu-list">
+          <li><strong>Art. 256:</strong> కేంద్ర చట్టాలను అమలు చేయడం రాష్ట్రాల బాధ్యత</li>
+          <li><strong>Art. 257:</strong> కేంద్రానికి ప్రతికూలంగా రాష్ట్రం వ్యవహరించకూడదు</li>
+          <li><strong>Art. 263:</strong> ఇంటర్-స్టేట్ కౌన్సిల్ - విభేదాల పరిష్కారానికి</li>
+          <li><strong>Art. 261:</strong> Full Faith & Credit - ఒక రాష్ట్ర చట్టపు చర్యలు మరో రాష్ట్రంలో చెల్లుబాటవుతాయి</li>
+        </ul>
+        <div class="section-heading">ఆర్థిక సంబంధాలు</div>
+        <ul class="telugu-list">
+          <li><strong>Art. 268:</strong> కేంద్రం వేసి, రాష్ట్రాలు వసూలు చేసే పన్నులు (Stamp Duty)</li>
+          <li><strong>Art. 269:</strong> కేంద్రం వేసి, వసూలు చేసి, రాష్ట్రాలకు ఇచ్చే పన్నులు</li>
+          <li><strong>Art. 270:</strong> కేంద్రం వేసే పన్నులు - GST ద్వారా పంచుకోవడం</li>
+          <li><strong>Art. 280:</strong> ఆర్థిక సంఘం (Finance Commission) - పన్ను పంపకానికి</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ TAB 2: FUNDAMENTAL RIGHTS ============ -->
+  <div id="tab2" class="section-panel">
+
+    <div class="chapter-index">
+      <h3>📋 ప్రాథమిక హక్కులు - అంశాలు</h3>
+      <div class="chapter-links">
+        <a class="chapter-link" onclick="openCard('fr1')">6 ప్రాథమిక హక్కులు</a>
+        <a class="chapter-link" onclick="openCard('fr2')">సమానత్వ హక్కు</a>
+        <a class="chapter-link" onclick="openCard('fr3')">స్వాతంత్ర్య హక్కు</a>
+        <a class="chapter-link" onclick="openCard('fr4')">దోపిడీకి వ్యతిరేక హక్కు</a>
+        <a class="chapter-link" onclick="openCard('fr5')">మత స్వాతంత్ర్య హక్కు</a>
+        <a class="chapter-link" onclick="openCard('fr6')">సాంస్కృతిక విద్యా హక్కులు</a>
+        <a class="chapter-link" onclick="openCard('fr7')">రాజ్యాంగ పరిహార హక్కు</a>
+        <a class="chapter-link" onclick="openCard('fr8')">రిట్ లు - 5 రకాలు</a>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <h4>📌 ప్రాథమిక హక్కులు - సంక్షిప్త పరిచయం</h4>
+      భాగం-3 (Art. 12-35) లో ఉన్నాయి. అమెరికా రాజ్యాంగం "Bill of Rights" నుండి స్ఫూర్తి. 6 ప్రాథమిక హక్కులు మాత్రమే (ఆస్తి హక్కు 44వ సవరణ 1978 లో తొలగించారు - ఇప్పుడు Art. 300A కింద చట్టపరమైన హక్కు మాత్రమే).
+    </div>
+
+    <div class="topic-card" id="fr1">
+      <div class="card-header" onclick="toggleCard('frb1','frt1')">
+        <div class="card-title">
+          <div class="icon icon-saffron">⚖️</div>
+          6 ప్రాథమిక హక్కులు - సంపూర్ణ జాబితా
+        </div>
+        <div class="card-toggle" id="frt1">▼</div>
+      </div>
+      <div class="card-body" id="frb1">
+        <table class="article-table">
+          <thead><tr><th>హక్కు</th><th>ఆర్టికల్స్</th><th>ముఖ్య అంశాలు</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1. సమానత్వ హక్కు</strong></td><td>14-18</td><td>చట్టం ముందు సమానత్వం, వివక్ష నిషేధం, అంటరానితనం నిర్మూలన, బిరుదుల రద్దు</td></tr>
+            <tr><td><strong>2. స్వాతంత్ర్య హక్కు</strong></td><td>19-22</td><td>6 స్వాతంత్ర్యాలు, వ్యక్తిగత స్వాతంత్ర్యం, నిర్బంధ రక్షణ</td></tr>
+            <tr><td><strong>3. దోపిడీకి వ్యతిరేక హక్కు</strong></td><td>23-24</td><td>మానవ అక్రమ రవాణా నిషేధం, బాల కార్మికుల నిషేధం</td></tr>
+            <tr><td><strong>4. మత స్వాతంత్ర్య హక్కు</strong></td><td>25-28</td><td>మతం పాటించే స్వాతంత్ర్యం, మత సంస్థలు నడిపే హక్కు</td></tr>
+            <tr><td><strong>5. సాంస్కృతిక-విద్యా హక్కులు</strong></td><td>29-30</td><td>మైనారిటీ హక్కులు, విద్యా సంస్థలు నడిపే హక్కు</td></tr>
+            <tr><td><strong>6. రాజ్యాంగ పరిహారం హక్కు</strong></td><td>32-35</td><td>రిట్ లు వేసే హక్కు, సుప్రీం కోర్టుకు వెళ్ళే హక్కు</td></tr>
+          </tbody>
+        </table>
+        <div class="important-note">గమనించండి: Art. 31 (ఆస్తి హక్కు) 44వ సవరణ 1978 లో తొలగించారు. ఇప్పుడు 6 మాత్రమే ఉన్నాయి.</div>
+      </div>
+    </div>
+
+    <div class="topic-card green" id="fr2">
+      <div class="card-header" onclick="toggleCard('frb2','frt2')">
+        <div class="card-title">
+          <div class="icon icon-green">⚖️</div>
+          సమానత్వ హక్కు (Art. 14-18) - లోతైన వివరణ
+        </div>
+        <div class="card-toggle" id="frt2">▼</div>
+      </div>
+      <div class="card-body" id="frb2">
+        <ul class="telugu-list">
+          <li><strong>Art. 14 - చట్టం ముందు సమానత్వం:</strong> భారత భూభాగంలో ఏ వ్యక్తికైనా - చట్టం ముందు సమానత్వం + చట్టాల సమాన రక్షణ. "చట్టం ముందు సమానత్వం" → బ్రిటన్ నుండి. "చట్టాల సమాన రక్షణ" → అమెరికా నుండి. Reasonable Classification అనుమతించబడుతుంది.</li>
+          <li><strong>Art. 15 - వివక్ష నిషేధం:</strong> మతం, జాతి, కులం, లింగం, జన్మ స్థలం ఆధారంగా వివక్ష నిషేధం. మహిళలు, పిల్లలకు ప్రత్యేక సదుపాయాలు కల్పించవచ్చు (Protective discrimination). SC/ST/OBC లకు రిజర్వేషన్లు అనుమతించబడతాయి.</li>
+          <li><strong>Art. 16 - ప్రభుత్వ ఉద్యోగాలలో సమాన అవకాశాలు:</strong> నివాసం-కులం-మతం-జాతి ఆధారంగా వివక్ష నిషేధం. వెనకబడిన వర్గాలకు రిజర్వేషన్లు అనుమతి (Art. 16(4)). అభివృద్ధి చెందని వర్గాలకు రిజర్వేషన్ - EWS 10% (103వ సవరణ 2019).</li>
+          <li><strong>Art. 17 - అంటరానితనం నిర్మూలన:</strong> అంటరానితనం పూర్తిగా నిషేధం. నేరంగా పరిగణిస్తారు. Protection of Civil Rights Act 1955 అమలు చేస్తుంది.</li>
+          <li><strong>Art. 18 - బిరుదుల రద్దు:</strong> రాజ్య ప్రభుత్వం ఎటువంటి బిరుదూ ఇవ్వడానికి వీల్లేదు. కానీ సైనిక మరియు విద్యా బిరుదులు అనుమతి. "భారత రత్న", "పద్మ" అవార్డులు అనుమతించబడ్డాయి (1996 జాతీయ అధికార పార్టీ కేసులో).</li>
+        </ul>
+        <div class="exam-tip">Art. 15(3) - మహిళలు మరియు పిల్లలకు ప్రత్యేక చట్టాలు చేయవచ్చు. Art. 15(4) - SC/ST లకు ప్రత్యేక సదుపాయాలు (1వ సవరణ 1951 లో చేర్చారు). Art. 15(5) - OBC లకు విద్యా రంగంలో రిజర్వేషన్లు (93వ సవరణ 2005).</div>
+      </div>
+    </div>
+
+    <div class="topic-card blue" id="fr3">
+      <div class="card-header" onclick="toggleCard('frb3','frt3')">
+        <div class="card-title">
+          <div class="icon icon-blue">🕊️</div>
+          స్వాతంత్ర్య హక్కు (Art. 19-22) - సంపూర్ణ వివరణ
+        </div>
+        <div class="card-toggle" id="frt3">▼</div>
+      </div>
+      <div class="card-body" id="frb3">
+        <div class="section-heading">Art. 19 - 6 స్వాతంత్ర్యాలు (మొదట 7 ఉండేవి)</div>
+        <table class="article-table">
+          <thead><tr><th>Art.</th><th>స్వాతంత్ర్యం</th><th>పరిమితులు</th></tr></thead>
+          <tbody>
+            <tr><td>19(1)(a)</td><td>మాట్లాడే, భావ ప్రకటన స్వాతంత్ర్యం</td><td>భారత సార్వభౌమత్వం, రాష్ట్ర భద్రత, విదేశీ సంబంధాలు, న్యాయ ధిక్కారం, మర్యాద, అశ్లీలత</td></tr>
+            <tr><td>19(1)(b)</td><td>శాంతియుతంగా, నిరాయుధంగా సమావేశం</td><td>సార్వజనిక క్రమం, భారత సార్వభౌమత్వం</td></tr>
+            <tr><td>19(1)(c)</td><td>సంఘాలు, యూనియన్లు స్థాపించే హక్కు</td><td>సార్వజనిక క్రమం, నైతికత, భారత సార్వభౌమత్వం</td></tr>
+            <tr><td>19(1)(d)</td><td>భారత్ అంతటా స్వేచ్ఛగా తిరిగే హక్కు</td><td>సాధారణ ప్రజల ప్రయోజనం, SC/ST ల ప్రయోజనం</td></tr>
+            <tr><td>19(1)(e)</td><td>భారత్ ఎక్కడైనా నివాసం ఏర్పాటు</td><td>సాధారణ ప్రజల ప్రయోజనం, SC/ST ల ప్రయోజనం</td></tr>
+            <tr><td>19(1)(g)</td><td>ఏదైనా వృత్తి, వ్యాపారం చేసే హక్కు</td><td>ప్రజల ప్రయోజనం, పెట్టుబడి నిర్దేశాలు</td></tr>
+          </tbody>
+        </table>
+        <div class="info-box warning"><h4>⚠️ గమనించండి:</h4>Art. 19(1)(f) - ఆస్తి హక్కు - 44వ సవరణ 1978 లో తొలగించారు. అందుకే ఇప్పుడు 6 స్వాతంత్ర్యాలు మాత్రమే.</div>
+
+        <div class="section-heading">Art. 20 - నేరాల నుండి రక్షణ</div>
+        <ul class="telugu-list">
+          <li><strong>Ex-post Facto చట్టం నిషేధం:</strong> నేరం చేసిన తర్వాత చేసిన చట్టాన్ని వర్తించలేరు</li>
+          <li><strong>Double Jeopardy నిషేధం:</strong> ఒకే నేరానికి రెండుసార్లు శిక్ష వేయలేరు</li>
+          <li><strong>Self Incrimination నిషేధం:</strong> తనకు వ్యతిరేకంగా సాక్ష్యం చెప్పమని నిర్బంధించలేరు</li>
+        </ul>
+
+        <div class="section-heading">Art. 21 - జీవించే హక్కు మరియు వ్యక్తిగత స్వాతంత్ర్యం</div>
+        <div class="info-box success"><h4>✅ "జీవించే హక్కు" చాలా విస్తృతంగా వ్యాఖ్యానించబడింది:</h4>
+        ఆహారం హక్కు, ఆరోగ్యం హక్కు, విద్య హక్కు, గోప్యత హక్కు (Privacy - పుట్టుస్వామి కేసు 2017), గౌరవంగా జీవించే హక్కు, స్వచ్ఛమైన పర్యావరణం హక్కు, వేగంగా విచారణ హక్కు, బందీ ఉచిత న్యాయ సహాయం.</div>
+
+        <div class="section-heading">Art. 22 - అరెస్టు మరియు నిర్బంధం నుండి రక్షణ</div>
+        <ul class="telugu-list">
+          <li>అరెస్టు కారణం తెలుసుకునే హక్కు</li>
+          <li>24 గంటల్లో మేజిస్ట్రేట్ ముందు హాజరు</li>
+          <li>న్యాయవాది ద్వారా రక్షించుకునే హక్కు</li>
+          <li>కానీ: నిరోధక నిర్బంధ చట్టాలకు ఇవి వర్తించవు</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="topic-card pink" id="fr4">
+      <div class="card-header" onclick="toggleCard('frb4','frt4')">
+        <div class="card-title">
+          <div class="icon icon-saffron">🚫</div>
+          దోపిడీకి వ్యతిరేక హక్కు (Art. 23-24)
+        </div>
+        <div class="card-toggle" id="frt4">▼</div>
+      </div>
+      <div class="card-body" id="frb4">
+        <ul class="telugu-list">
+          <li><strong>Art. 23 - మానవ అక్రమ రవాణా నిషేధం:</strong> బలవంతపు శ్రమ నిషేధం (Forced Labour). బేగారు నిషేధం. వేశ్యావృత్తి నిషేధం. మానవ అక్రమ రవాణా నిషేధం. ఉల్లంఘన నేరం. రాష్ట్ర ప్రజా ప్రయోజన సేవలు మాత్రమే మినహాయింపు.</li>
+          <li><strong>Art. 24 - బాల కార్మికత నిషేధం:</strong> 14 సంవత్సరాల లోపు పిల్లలను ఫ్యాక్టరీలు, గనులు, ప్రమాదకర పనులలో నియమించలేరు. Child Labour (Prohibition & Regulation) Amendment Act 2016 - 14 సంవత్సరాల లోపు అన్ని పనులలో నిషేధం. 14-18 ఏళ్ళ పిల్లలకు ప్రమాదకర పనులు నిషేధం.</li>
+        </ul>
+        <div class="exam-tip">బాల కార్మికత నిషేధం - "ఫ్యాక్టరీ, గని, లేదా ఇతర ప్రమాదకర పని" మాత్రమే నిషేధం - Art. 24 లో. కుటుంబ వ్యాపారంలో పని చేయించడం ఇక్కడ నిషేధించబడలేదు (కానీ 2016 చట్టం వేరే).</div>
+      </div>
+    </div>
+
+    <div class="topic-card green" id="fr5">
+      <div class="card-header" onclick="toggleCard('frb5','frt5')">
+        <div class="card-title">
+          <div class="icon icon-green">🕌</div>
+          మత స్వాతంత్ర్య హక్కు (Art. 25-28)
+        </div>
+        <div class="card-toggle" id="frt5">▼</div>
+      </div>
+      <div class="card-body" id="frb5">
+        <ul class="telugu-list">
+          <li><strong>Art. 25 - మతాన్ని పాటించే స్వాతంత్ర్యం:</strong> వ్యక్తులకు మతాన్ని పాటించే, ప్రచారం చేసే హక్కు. కానీ: ప్రభుత్వం సామాజిక సంస్కరణ చట్టాలు చేయవచ్చు. హిందువులలో సిక్కులు, జైనులు, బౌద్ధులు చేర్చబడ్డారు (Art. 25 వివరణలో).</li>
+          <li><strong>Art. 26 - మత సంస్థలు నిర్వహించే హక్కు:</strong> మత సంస్థలు స్థాపించే హక్కు. ఆస్తులు నిర్వహించే హక్కు. కానీ: నైతికత, ప్రజారోగ్యం పేరుతో పరిమితులు.</li>
+          <li><strong>Art. 27 - మత ప్రచారానికి పన్ను నిషేధం:</strong> ఏదైనా మతం ప్రచారానికి ప్రభుత్వం పన్ను వసూలు చేయలేదు.</li>
+          <li><strong>Art. 28 - ప్రభుత్వ విద్యా సంస్థలలో మత బోధన నిషేధం:</strong> పూర్తిగా ప్రభుత్వ నిధులతో నడిచే సంస్థల్లో మత బోధన నిషేధం. ప్రభుత్వ గుర్తింపు పొందిన సంస్థల్లో ఐచ్ఛికంగా అనుమతి.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="topic-card blue" id="fr6">
+      <div class="card-header" onclick="toggleCard('frb6','frt6')">
+        <div class="card-title">
+          <div class="icon icon-blue">📚</div>
+          సాంస్కృతిక-విద్యా హక్కులు (Art. 29-30) + రాజ్యాంగ పరిహారం (Art. 32)
+        </div>
+        <div class="card-toggle" id="frt6">▼</div>
+      </div>
+      <div class="card-body" id="frb6">
+        <ul class="telugu-list">
+          <li><strong>Art. 29 - మైనారిటీల సాంస్కృతిక హక్కు:</strong> ప్రత్యేక భాష, లిపి, సంస్కృతి ఉన్న వారు దాన్ని కాపాడుకునే హక్కు. ప్రభుత్వ సహాయం పొందే సంస్థల్లో కేవలం మతం/జాతి/భాష ఆధారంగా ప్రవేశం నిరాకరించలేరు.</li>
+          <li><strong>Art. 30 - మైనారిటీ విద్యా సంస్థలు:</strong> మత మరియు భాషా మైనారిటీలు విద్యా సంస్థలు స్థాపించి నిర్వహించవచ్చు. ప్రభుత్వం సహాయం ఇచ్చేటప్పుడు వివక్ష చూపలేదు.</li>
+        </ul>
+        <div class="section-heading">Art. 32 - రాజ్యాంగ పరిహారం హక్కు (అంబేద్కర్ దీన్ని "హృదయం" అన్నారు)</div>
+        <div class="info-box success"><h4>✅ ఈ హక్కు ద్వారా 5 రిట్ లు వేయవచ్చు (సుప్రీం కోర్టులో):</h4>
+        Habeas Corpus | Mandamus | Prohibition | Certiorari | Quo Warranto
+        హైకోర్టులో Art. 226 ద్వారా రిట్ లు వేయవచ్చు (ప్రాథమిక హక్కులు + ఇతర అంశాలపై కూడా).</div>
+      </div>
+    </div>
+
+    <div class="topic-card" id="fr8">
+      <div class="card-header" onclick="toggleCard('frb8','frt8')">
+        <div class="card-title">
+          <div class="icon icon-saffron">📜</div>
+          5 రిట్ లు - సంపూర్ణ వివరణ
+        </div>
+        <div class="card-toggle" id="frt8">▼</div>
+      </div>
+      <div class="card-body" id="frb8">
+        <table class="article-table">
+          <thead><tr><th>రిట్ పేరు</th><th>అర్థం</th><th>ఎప్పుడు వేస్తారు</th><th>వ్యతిరేకం ఎవరిపై</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Habeas Corpus</strong><br>(బందీ ప్రత్యక్ష)</td><td>"శరీరాన్ని సమర్పించు"</td><td>చట్టవిరుద్ధ నిర్బంధం నుండి విముక్తికి</td><td>ప్రభుత్వం/ప్రైవేటు వ్యక్తి</td></tr>
+            <tr><td><strong>Mandamus</strong><br>(పరమాదేశ్)</td><td>"మేము ఆదేశిస్తున్నాం"</td><td>అధికారి తన విధిని నిర్వర్తించనప్పుడు</td><td>ప్రభుత్వ అధికారులు, న్యాయ సంస్థలు</td></tr>
+            <tr><td><strong>Prohibition</strong><br>(నిషేధాజ్ఞ)</td><td>"నిరోధించు"</td><td>దిగువ కోర్టు అధికార పరిధి దాటినప్పుడు - ముందు ఆపడానికి</td><td>న్యాయ సంస్థలు మాత్రమే</td></tr>
+            <tr><td><strong>Certiorari</strong><br>(ఉత్ప్రేషణ)</td><td>"నిర్ధారించబడాలి"</td><td>దిగువ కోర్టు తీర్పు తప్పు అయినప్పుడు - తర్వాత రద్దు చేయడానికి</td><td>న్యాయ సంస్థలు మాత్రమే</td></tr>
+            <tr><td><strong>Quo Warranto</strong><br>(ఏ అధికారంతో)</td><td>"ఏ అధికారంతో పదవి నిర్వహిస్తున్నారు"</td><td>పదవిలో ఉన్న వ్యక్తికి అర్హత లేదని అనిపించినప్పుడు</td><td>ప్రభుత్వ పదవులు</td></tr>
+          </tbody>
+        </table>
+        <div class="exam-tip">Habeas Corpus - అత్యవసర స్థితిలో కూడా వేయవచ్చు (44వ సవరణ తర్వాత - Art. 20, 21 లను suspend చేయలేరు). Mandamus - ప్రెసిడెంట్, గవర్నర్ పై వేయలేరు.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ TAB 3: DPSP + DUTIES ============ -->
+  <div id="tab3" class="section-panel">
+
+    <div class="topic-card blue">
+      <div class="card-header" onclick="toggleCard('dpb1','dpt1')">
+        <div class="card-title">
+          <div class="icon icon-blue">🎯</div>
+          నిర్దేశక సూత్రాలు (DPSP) - భాగం 4 (Art. 36-51) - సంపూర్ణ వివరణ
+        </div>
+        <div class="card-toggle" id="dpt1">▼</div>
+      </div>
+      <div class="card-body" id="dpb1">
+        <div class="info-box"><h4>📌 DPSP గురించి:</h4>
+        అయర్లాండ్ నుండి స్ఫూర్తి. న్యాయస్థానాల ద్వారా అమలు చేయలేరు (Non-justiciable). కానీ ప్రభుత్వ విధానాలకు దిశానిర్దేశనం. రాజ్యాంగం "Instrument of Instructions" అంటారు. DPSP vs ప్రాథమిక హక్కులు - వివాదంలో ఎవరు గెలుస్తారు?</div>
+
+        <div class="section-heading">DPSP యొక్క వర్గీకరణ</div>
+        <table class="article-table">
+          <thead><tr><th>రకం</th><th>ఆర్టికల్</th><th>విషయం</th></tr></thead>
+          <tbody>
+            <tr><td><strong>సామాజిక-ఆర్థిక</strong></td><td>Art. 38</td><td>సాంఘిక న్యాయంతో కూడిన సమాజ స్థాపన</td></tr>
+            <tr><td><strong>సామాజిక-ఆర్థిక</strong></td><td>Art. 39</td><td>సమాన పని-సమాన వేతనం, పిల్లల రక్షణ, స్త్రీ-పురుష సమాన వేతనం</td></tr>
+            <tr><td><strong>సామాజిక-ఆర్థిక</strong></td><td>Art. 39A</td><td>ఉచిత న్యాయ సహాయం (42వ సవరణ 1976)</td></tr>
+            <tr><td><strong>సామాజిక-ఆర్థిక</strong></td><td>Art. 40</td><td>గ్రామ పంచాయతీల స్థాపన</td></tr>
+            <tr><td><strong>సామాజిక-ఆర్థిక</strong></td><td>Art. 41</td><td>పని హక్కు, విద్య హక్కు, ప్రజా సహాయం</td></tr>
+            <tr><td><strong>సామాజిక-ఆర్థిక</strong></td><td>Art. 42</td><td>న్యాయమైన పని పరిస్థితులు, ప్రసూతి సహాయం</td></tr>
+            <tr><td><strong>సామాజిక-ఆర్థిక</strong></td><td>Art. 43</td><td>కార్మికులకు జీవన వేతనం, గ్రామ పరిశ్రమలు</td></tr>
+            <tr><td><strong>సామాజిక-ఆర్థిక</strong></td><td>Art. 43A</td><td>పరిశ్రమ నిర్వహణలో కార్మికుల భాగస్వామ్యం (42వ సవరణ)</td></tr>
+            <tr><td><strong>సామాజిక-ఆర్థిక</strong></td><td>Art. 43B</td><td>సహకార సంఘాల ప్రోత్సాహం (97వ సవరణ 2011)</td></tr>
+            <tr><td><strong>గాంధేయ</strong></td><td>Art. 44</td><td>ఏకరీతి పౌర స్మృతి (UCC)</td></tr>
+            <tr><td><strong>గాంధేయ</strong></td><td>Art. 45</td><td>6 సంవత్సరాల వయసు లోపు పిల్లల సంరక్షణ (86వ సవరణ 2002 మార్పు)</td></tr>
+            <tr><td><strong>గాంధేయ</strong></td><td>Art. 46</td><td>SC/ST మరియు వెనుకబడిన వర్గాల విద్యా-ఆర్థిక అభివృద్ధి</td></tr>
+            <tr><td><strong>గాంధేయ</strong></td><td>Art. 47</td><td>పోషకాహార స్థాయి పెంచడం, మత్తు పానీయాల నిషేధం</td></tr>
+            <tr><td><strong>గాంధేయ</strong></td><td>Art. 48</td><td>వ్యవసాయం మరియు పశు పోషణ, గోవధ నిషేధం</td></tr>
+            <tr><td><strong>గాంధేయ</strong></td><td>Art. 48A</td><td>పర్యావరణ రక్షణ (42వ సవరణ 1976)</td></tr>
+            <tr><td><strong>లిబరల్-మేధావి</strong></td><td>Art. 49</td><td>జాతీయ ప్రాముఖ్యత కల స్మారకాల రక్షణ</td></tr>
+            <tr><td><strong>లిబరల్-మేధావి</strong></td><td>Art. 50</td><td>న్యాయ-కార్యనిర్వాహక విభజన</td></tr>
+            <tr><td><strong>లిబరల్-మేధావి</strong></td><td>Art. 51</td><td>అంతర్జాతీయ శాంతి మరియు భద్రత, UN చార్టర్ గౌరవం</td></tr>
+          </tbody>
+        </table>
+
+        <div class="section-heading">⚔️ DPSP vs ప్రాథమిక హక్కులు - కేసుల చరిత్ర</div>
+        <ul class="telugu-list">
+          <li><strong>చంపకం దొరైరాజన్ కేసు (1951):</strong> ప్రాథమిక హక్కులే గెలుస్తాయి. → పరిష్కారంగా 1వ సవరణ (1951) తెచ్చారు.</li>
+          <li><strong>గోలక్‌నాథ్ కేసు (1967):</strong> పార్లమెంట్ ప్రాథమిక హక్కులు సవరించలేదు. → పరిష్కారంగా 24వ సవరణ (1971) తెచ్చారు.</li>
+          <li><strong>కేశవానంద భారతి కేసు (1973):</strong> "రాజ్యాంగ మూల నిర్మాణం" సిద్ధాంతం. DPSP కోసం ప్రాథమిక హక్కులు సవరించవచ్చు, కానీ మూల నిర్మాణం మార్చలేరు.</li>
+          <li><strong>మినర్వా మిల్స్ కేసు (1980):</strong> ప్రాథమిక హక్కులు + DPSP ఒకే నాణేనికి రెండు వైపులు. రెండూ సమతుల్యంగా ఉండాలి.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="topic-card green">
+      <div class="card-header" onclick="toggleCard('dpb2','dpt2')">
+        <div class="card-title">
+          <div class="icon icon-green">✅</div>
+          ప్రాథమిక విధులు (Fundamental Duties) - Art. 51A
+        </div>
+        <div class="card-toggle" id="dpt2">▼</div>
+      </div>
+      <div class="card-body" id="dpb2">
+        <div class="info-box warning"><h4>📌 పరిచయం:</h4>
+        42వ సవరణ 1976 లో - USSR నుండి స్ఫూర్తి. స్వరణ్ సింగ్ కమిటీ సిఫారసు. మొదట 10 విధులు. 86వ సవరణ 2002 లో 11వ విధి చేర్చారు.</div>
+        <ul class="numbered-list">
+          <li>రాజ్యాంగాన్ని పాటించాలి, జాతీయ పతాకం మరియు గీతాన్ని గౌరవించాలి.</li>
+          <li>స్వాతంత్ర్య సమరానికి ప్రేరణ ఇచ్చిన ఆదర్శాలను గౌరవించి అనుసరించాలి.</li>
+          <li>భారత సార్వభౌమత్వం, ఐక్యత, సమగ్రతను కాపాడాలి.</li>
+          <li>దేశాన్ని రక్షించి, అవసరమైతే జాతీయ సేవ చేయాలి.</li>
+          <li>మత, భాషా, ప్రాంతీయ, వర్గ వైవిధ్యాలను అధిగమించి సౌభ్రాతృత్వాన్ని నెలకొల్పాలి.</li>
+          <li>మన సమ్మేళన సంస్కృతిని విలువపరచి కాపాడాలి.</li>
+          <li>అడవులు, సరస్సులు, నదులు, వన్యప్రాణులు వంటి సహజ పర్యావరణాన్ని కాపాడి అభివృద్ధిపరచాలి.</li>
+          <li>శాస్త్రీయ దృక్పథం, మానవీయత, జిజ్ఞాస మరియు సంస్కరణ స్ఫూర్తిని పెంపొందించాలి.</li>
+          <li>ప్రజా ఆస్తిని కాపాడి హింసను దూరంగా పెట్టాలి.</li>
+          <li>వ్యక్తిగతంగా మరియు సామూహికంగా అన్ని రంగాలలో ప్రజ్ఞాపాటవాలు అభివృద్ధి చేసుకోవాలి.</li>
+          <li><strong>(11వది - 86వ సవరణ 2002):</strong> 6-14 సంవత్సరాల పిల్లలకు విద్యావకాశాలు కల్పించడం తల్లిదండ్రుల విధి.</li>
+        </ul>
+        <div class="exam-tip">ప్రాథమిక విధులు - Non-justiciable (న్యాయస్థానాల ద్వారా అమలు చేయలేరు). కానీ ఉల్లంఘనపై పార్లమెంట్ చట్టం చేయవచ్చు. వర్మ కమిటీ (1999) - ఈ విధులు ఎలా అమలు చేయాలో సిఫారసు చేసింది.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ TAB 4: CENTRAL GOVERNMENT ============ -->
+  <div id="tab4" class="section-panel">
+
+    <div class="topic-card" >
+      <div class="card-header" onclick="toggleCard('cgb1','cgt1')">
+        <div class="card-title">
+          <div class="icon icon-saffron">👑</div>
+          రాష్ట్రపతి (President) - Art. 52-73 - సంపూర్ణ వివరణ
+        </div>
+        <div class="card-toggle" id="cgt1">▼</div>
+      </div>
+      <div class="card-body" id="cgb1">
+        <div class="facts-grid">
+          <div class="fact-item"><div class="fact-label">పదవి</div><div class="fact-value">దేశ రాజ్యాంగ అధిపతి</div></div>
+          <div class="fact-item"><div class="fact-label">కార్యాలయం</div><div class="fact-value">రాష్ట్రపతి భవన్, న్యూ ఢిల్లీ</div></div>
+          <div class="fact-item"><div class="fact-label">పదవి కాలం</div><div class="fact-value">5 సంవత్సరాలు</div></div>
+          <div class="fact-item"><div class="fact-label">పునర్ నామినేషన్</div><div class="fact-value">పరిమితి లేదు</div></div>
+          <div class="fact-item"><div class="fact-label">జీతం</div><div class="fact-value">రూ. 5 లక్షలు/నెల</div></div>
+          <div class="fact-item"><div class="fact-label">ఎన్నిక పద్ధతి</div><div class="fact-value">పరోక్ష ఎన్నిక</div></div>
+        </div>
+        <div class="section-heading">అర్హతలు (Art. 58)</div>
+        <ul class="telugu-list">
+          <li>భారత పౌరుడై ఉండాలి</li>
+          <li>వయసు 35 సంవత్సరాలు పూర్తయి ఉండాలి</li>
+          <li>లోక్‌సభ సభ్యుడయ్యే అర్హత ఉండాలి</li>
+          <li>కేంద్ర/రాష్ట్ర ప్రభుత్వాలలో లాభదాయక పదవి ఉండరాదు</li>
+          <li>రాష్ట్రపతి, ఉపరాష్ట్రపతి, గవర్నర్ అయినా అర్హులే</li>
+        </ul>
+        <div class="section-heading">ఎన్నిక (Art. 54-55)</div>
+        <ul class="telugu-list">
+          <li>ఎలెక్టోరల్ కాలేజ్ ద్వారా ఎన్నిక</li>
+          <li>పార్లమెంట్ ఉభయ సభల నిర్వాచిత సభ్యులు + రాష్ట్ర శాసనసభల నిర్వాచిత సభ్యులు + UT (Delhi, Puducherry) శాసనసభల నిర్వాచిత సభ్యులు</li>
+          <li>నామినేటెడ్ సభ్యులు ఓటు వేయలేరు</li>
+          <li>Single Transferable Vote + Proportional Representation పద్ధతి</li>
+          <li>గుప్త ఓటింగ్ (Secret Ballot)</li>
+        </ul>
+        <div class="section-heading">రాష్ట్రపతి అధికారాలు</div>
+        <table class="article-table">
+          <thead><tr><th>రకం</th><th>అధికారం</th><th>ముఖ్య విషయాలు</th></tr></thead>
+          <tbody>
+            <tr><td><strong>కార్యనిర్వాహక</strong></td><td>Art. 53</td><td>కార్యనిర్వాహక అధికారం - ప్రధాన మంత్రి నేతృత్వంలో మంత్రి మండలి ద్వారా అమలు</td></tr>
+            <tr><td><strong>శాసన</strong></td><td>Art. 85</td><td>పార్లమెంట్ సమావేశం పిలవడం, వాయిదా, రద్దు. ప్రసంగం.</td></tr>
+            <tr><td><strong>ఆర్డినెన్స్</strong></td><td>Art. 123</td><td>సెషన్ లేనప్పుడు ఆర్డినెన్స్ జారీ - 6 వారాల్లో పార్లమెంట్ ఆమోదం అవసరం</td></tr>
+            <tr><td><strong>క్షమాభిక్ష</strong></td><td>Art. 72</td><td>క్షమాభిక్ష, శిక్ష తగ్గించడం, రద్దు చేయడం. మరణశిక్ష - కేవలం రాష్ట్రపతికే ఉంది.</td></tr>
+            <tr><td><strong>అత్యవసర</strong></td><td>Art. 352,356,360</td><td>జాతీయ అత్యవసర స్థితి, రాష్ట్రపతి పాలన, ఆర్థిక అత్యవసర స్థితి</td></tr>
+            <tr><td><strong>సైనిక</strong></td><td>Art. 53(2)</td><td>సర్వ సేనాధిపతి - ఆర్మీ, నేవీ, ఎయిర్ ఫోర్స్ అధినేత</td></tr>
+          </tbody>
+        </table>
+        <div class="section-heading">వీటో అధికారాలు</div>
+        <ul class="telugu-list">
+          <li><strong>సంపూర్ణ వీటో (Absolute Veto):</strong> ప్రైవేట్ మెంబర్ బిల్లు మరియు మంత్రి మండలి పదవీ విరమణ తర్వాత వచ్చిన బిల్లులపై - ఆమోదించకపోయినా చెల్లదు.</li>
+          <li><strong>నిలిపే వీటో (Suspensive Veto):</strong> సాధారణ బిల్లు తిరిగి పంపవచ్చు. పార్లమెంట్ మళ్ళీ ఆమోదిస్తే రాష్ట్రపతి ఆమోదించాల్సిందే.</li>
+          <li><strong>జేబులో వెట్టుకునే వీటో (Pocket Veto):</strong> కాలపరిమితి లేకపోవడంతో ఆమోదం ఇవ్వకుండా అలా ఉంచడం. భారత్‌లో అనుమతి ఉంది - అమెరికాలాగా.</li>
+        </ul>
+        <div class="important-note">రాష్ట్రపతిని అభిశంసన (Impeachment) చేయడానికి - Art. 61. ఉభయ సభలూ ప్రత్యేక మెజారిటీతో. గవర్నర్‌ను అభిశంసన చేయే నిబంధన లేదు.</div>
+
+        <div class="section-heading">అత్యవసర నిబంధనలు</div>
+        <table class="article-table">
+          <thead><tr><th>రకం</th><th>ఆర్టికల్</th><th>కారణాలు</th><th>విశేషాలు</th></tr></thead>
+          <tbody>
+            <tr><td><strong>జాతీయ అత్యవసర స్థితి</strong></td><td>Art. 352</td><td>యుద్ధం, విదేశీ దాడి, సాయుధ తిరుగుబాటు</td><td>44వ సవరణ - "Internal Disturbance" → "Armed Rebellion". ప్రకటించినవి: 1962, 1971, 1975</td></tr>
+            <tr><td><strong>రాష్ట్రపతి పాలన</strong></td><td>Art. 356</td><td>రాష్ట్రంలో రాజ్యాంగ వ్యవస్థ విఫలం</td><td>గరిష్ఠం 3 సంవత్సరాలు. SR బొమ్మై కేసు 1994 - పరిమితులు పెట్టారు</td></tr>
+            <tr><td><strong>ఆర్థిక అత్యవసర</strong></td><td>Art. 360</td><td>ఆర్థిక స్థిరత్వం ముప్పు</td><td>ఇప్పటివరకు ఒక్కసారీ ప్రకటించలేదు</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="topic-card green">
+      <div class="card-header" onclick="toggleCard('cgb2','cgt2')">
+        <div class="card-title">
+          <div class="icon icon-green">🧑‍💼</div>
+          ప్రధాన మంత్రి & మంత్రి మండలి - సంపూర్ణ వివరణ
+        </div>
+        <div class="card-toggle" id="cgt2">▼</div>
+      </div>
+      <div class="card-body" id="cgb2">
+        <div class="info-box success"><h4>✅ ప్రధాన మంత్రి - Art. 74, 75</h4>
+        వాస్తవ కార్యనిర్వాహక అధిపతి. రాష్ట్రపతి - నామమాత్రపు అధిపతి. "రాష్ట్రపతి ఉద్యానవనంలో పువ్వు, ప్రధాన మంత్రి అందులో తేనెటీగ" - అంటారు.</div>
+        <div class="section-heading">మంత్రి మండలి నిర్మాణం</div>
+        <table class="article-table">
+          <thead><tr><th>రకం</th><th>మంత్రి</th><th>విశేషాలు</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1వ స్థాయి</strong></td><td>క్యాబినెట్ మంత్రులు</td><td>ముఖ్యమైన మంత్రిత్వ శాఖలు. క్యాబినెట్ సమావేశాలలో పాల్గొంటారు.</td></tr>
+            <tr><td><strong>2వ స్థాయి</strong></td><td>రాష్ట్ర మంత్రులు (MoS)</td><td>స్వతంత్ర బాధ్యత లేదా ప్రత్యేక విభాగం. క్యాబినెట్‌లో సభ్యులు కాదు.</td></tr>
+            <tr><td><strong>3వ స్థాయి</strong></td><td>డిప్యూటీ మంత్రులు</td><td>సీనియర్ మంత్రుల సహాయంగా పని చేస్తారు.</td></tr>
+          </tbody>
+        </table>
+        <div class="section-heading">ముఖ్య నిబంధనలు</div>
+        <ul class="telugu-list">
+          <li>91వ సవరణ (2003) - మంత్రి మండలి సభ్యుల సంఖ్య లోక్‌సభ సభ్యుల 15% మించకూడదు (కనీసం 12 మంది)</li>
+          <li>మంత్రి మండలి లోక్‌సభకు సమష్టిగా జవాబుదారీ (Collective Responsibility - Art. 75(3))</li>
+          <li>ప్రధాన మంత్రి - రాష్ట్రపతికి వ్యక్తిగతంగా జవాబుదారీ (Art. 78)</li>
+          <li>అవిశ్వాస తీర్మానం ద్వారా మంత్రి మండలి తొలగించవచ్చు - లోక్‌సభలో మాత్రమే</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="topic-card blue">
+      <div class="card-header" onclick="toggleCard('cgb3','cgt3')">
+        <div class="card-title">
+          <div class="icon icon-blue">🏛️</div>
+          పార్లమెంట్ - సంపూర్ణ వివరణ (Art. 79-122)
+        </div>
+        <div class="card-toggle" id="cgt3">▼</div>
+      </div>
+      <div class="card-body" id="cgb3">
+        <div class="section-heading">లోక్‌సభ (House of the People - Art. 81)</div>
+        <div class="facts-grid">
+          <div class="fact-item"><div class="fact-label">గరిష్ఠ సభ్యులు</div><div class="fact-value">552 (ప్రస్తుతం 543)</div></div>
+          <div class="fact-item"><div class="fact-label">నిర్వాచిత సీట్లు</div><div class="fact-value">543</div></div>
+          <div class="fact-item"><div class="fact-label">పదవి కాలం</div><div class="fact-value">5 సంవత్సరాలు</div></div>
+          <div class="fact-item"><div class="fact-label">అర్హత వయసు</div><div class="fact-value">25 సంవత్సరాలు</div></div>
+          <div class="fact-item"><div class="fact-label">స్పీకర్</div><div class="fact-value">లోక్‌సభ ఎన్నుకుంటుంది</div></div>
+          <div class="fact-item"><div class="fact-label">ఎన్నిక</div><div class="fact-value">ప్రత్యక్ష ఎన్నిక (జనాభా ఆధారంగా)</div></div>
+        </div>
+
+        <div class="section-heading">రాజ్యసభ (Council of States - Art. 80)</div>
+        <div class="facts-grid">
+          <div class="fact-item"><div class="fact-label">గరిష్ఠ సభ్యులు</div><div class="fact-value">250</div></div>
+          <div class="fact-item"><div class="fact-label">నిర్వాచిత సభ్యులు</div><div class="fact-value">238</div></div>
+          <div class="fact-item"><div class="fact-label">నామినేటెడ్</div><div class="fact-value">12 (రాష్ట్రపతి)</div></div>
+          <div class="fact-item"><div class="fact-label">పదవి కాలం</div><div class="fact-value">6 సంవత్సరాలు (రాజ్యసభ శాశ్వత సభ)</div></div>
+          <div class="fact-item"><div class="fact-label">2 సంవత్సరాలకు ఒకసారి</div><div class="fact-value">⅓ సభ్యులు రిటైర్</div></div>
+          <div class="fact-item"><div class="fact-label">అర్హత వయసు</div><div class="fact-value">30 సంవత్సరాలు</div></div>
+          <div class="fact-item"><div class="fact-label">ఎన్నిక</div><div class="fact-value">రాష్ట్ర శాసనసభల నిర్వాచిత సభ్యులు</div></div>
+          <div class="fact-item"><div class="fact-label">చైర్మన్</div><div class="fact-value">ఉపరాష్ట్రపతి (పదవీ అధికారంగా)</div></div>
+        </div>
+
+        <div class="section-heading">లోక్‌సభకు మాత్రమే ఉన్న అధికారాలు</div>
+        <ul class="telugu-list">
+          <li>మనీ బిల్లు మొదట ప్రవేశపెట్టడం (Art. 109)</li>
+          <li>అవిశ్వాస తీర్మానం - మంత్రి మండలి తొలగింపు</li>
+          <li>కట్ మోషన్లు (బడ్జెట్ పై)</li>
+          <li>రాష్ట్రపతి అభిశంసనలో ఆరోపణలు</li>
+        </ul>
+
+        <div class="section-heading">రాజ్యసభకు మాత్రమే ఉన్న అధికారాలు</div>
+        <ul class="telugu-list">
+          <li>Art. 249 - రాష్ట్ర జాబితా విషయంపై పార్లమెంట్ చట్టానికి అనుమతి</li>
+          <li>Art. 312 - కొత్త అఖిల భారత సేవలు సృష్టించడానికి తీర్మానం</li>
+        </ul>
+
+        <div class="section-heading">మనీ బిల్లు vs ఆర్థిక బిల్లు vs సాధారణ బిల్లు</div>
+        <table class="article-table">
+          <thead><tr><th>రకం</th><th>మొదలు</th><th>రాజ్యసభ</th><th>ముఖ్య విషయం</th></tr></thead>
+          <tbody>
+            <tr><td>మనీ బిల్లు (Art. 110)</td><td>లోక్‌సభ మాత్రమే</td><td>14 రోజులలో పంపాలి - అభ్యంతరాలు మాత్రమే సూచించవచ్చు - ఆమోదం తప్పనిసరి కాదు</td><td>పన్నులు, రుణాలు, వ్యయాలు</td></tr>
+            <tr><td>ఆర్థిక బిల్లు Cat 1 (Art. 117)</td><td>లోక్‌సభ మాత్రమే</td><td>ఉమ్మడి సమావేశంలో పరిష్కారం</td><td>Arts. 110 + మనీ బిల్లు కాని</td></tr>
+            <tr><td>ఆర్థిక బిల్లు Cat 2</td><td>ఏ సభలోనైనా</td><td>సాధారణ బిల్లు మాదిరి</td><td>ఆర్థిక ప్రభావం ఉన్నా</td></tr>
+            <tr><td>సాధారణ బిల్లు</td><td>ఏ సభలోనైనా</td><td>పూర్తి అధికారం</td><td>ఉమ్మడి సమావేశంలో పరిష్కారం</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ TAB 5: STATE GOVERNMENT ============ -->
+  <div id="tab5" class="section-panel">
+
+    <div class="topic-card">
+      <div class="card-header" onclick="toggleCard('sgb1','sgt1')">
+        <div class="card-title">
+          <div class="icon icon-saffron">🏠</div>
+          గవర్నర్ - సంపూర్ణ వివరణ (Art. 153-162)
+        </div>
+        <div class="card-toggle" id="sgt1">▼</div>
+      </div>
+      <div class="card-body" id="sgb1">
+        <div class="facts-grid">
+          <div class="fact-item"><div class="fact-label">నియామకం</div><div class="fact-value">రాష్ట్రపతి (పత్రం ద్వారా)</div></div>
+          <div class="fact-item"><div class="fact-label">పదవి కాలం</div><div class="fact-value">రాష్ట్రపతి అభీష్టం వరకు (సాధారణంగా 5 సంవత్సరాలు)</div></div>
+          <div class="fact-item"><div class="fact-label">అర్హత వయసు</div><div class="fact-value">35 సంవత్సరాలు</div></div>
+          <div class="fact-item"><div class="fact-label">జీతం</div><div class="fact-value">రూ. 3.5 లక్షలు/నెల</div></div>
+        </div>
+        <div class="section-heading">గవర్నర్ అర్హతలు:</div>
+        <ul class="telugu-list">
+          <li>భారత పౌరుడై ఉండాలి</li>
+          <li>వయసు 35 సంవత్సరాలు పూర్తియి ఉండాలి</li>
+          <li>పార్లమెంట్ లేదా రాష్ట్ర శాసనసభ సభ్యుడు కాకూడదు</li>
+          <li>లాభదాయక పదవి ఉండకూడదు</li>
+          <li>రాజ్యాంగ సంప్రదాయం - సంబంధిత రాష్ట్రానికి బాహ్యుడై ఉండాలి</li>
+        </ul>
+        <div class="section-heading">విచక్షణాధికారాలు (Discretionary Powers):</div>
+        <ul class="telugu-list">
+          <li>ముఖ్యమంత్రి నియామకం - మెజారిటీ స్పష్టంగా లేనప్పుడు</li>
+          <li>శాసనసభ రద్దు సిఫారసు తిరస్కరించడం</li>
+          <li>బిల్లులు రాష్ట్రపతి పరిశీలనకు పంపడం</li>
+          <li>రాష్ట్రపతికి రాష్ట్ర వ్యవహారాల నివేదిక పంపడం</li>
+          <li>ఆర్డినెన్స్ జారీ (Art. 213) - రాష్ట్రపతి అనుమతితో</li>
+        </ul>
+        <div class="important-note">గవర్నర్ రాష్ట్రపతి "Agent" గా పని చేస్తారు. కానీ రాజ్యాంగ పదవి. గవర్నర్‌కు అభిశంసన నిబంధన లేదు. కానీ అవసరమైతే రాష్ట్రపతి తొలగించవచ్చు.</div>
+      </div>
+    </div>
+
+    <div class="topic-card green">
+      <div class="card-header" onclick="toggleCard('sgb2','sgt2')">
+        <div class="card-title">
+          <div class="icon icon-green">🏛️</div>
+          రాష్ట్ర శాసనసభ - సంపూర్ణ వివరణ
+        </div>
+        <div class="card-toggle" id="sgt2">▼</div>
+      </div>
+      <div class="card-body" id="sgb2">
+        <div class="section-heading">విధానసభ (Legislative Assembly)</div>
+        <ul class="telugu-list">
+          <li>గరిష్ఠ సభ్యులు: 500, కనీసం: 60</li>
+          <li>ప్రత్యక్ష ఎన్నిక - 5 సంవత్సరాల పదవి కాలం</li>
+          <li>అర్హత: 25 సంవత్సరాలు, భారత పౌరుడు</li>
+          <li>స్పీకర్ మరియు డిప్యూటీ స్పీకర్ ఎన్నిక</li>
+        </ul>
+        <div class="section-heading">విధానపరిషత్ (Legislative Council) - ఉన్న రాష్ట్రాలు:</div>
+        <div class="info-box warning"><h4>⚠️ ప్రస్తుతం విధాన పరిషత్ ఉన్న రాష్ట్రాలు (6):</h4>
+        ఆంధ్రప్రదేశ్ ✓ | తెలంగాణ ✓ | ఉత్తరప్రదేశ్ | బీహార్ | మహారాష్ట్ర | కర్నాటక</div>
+        <ul class="telugu-list">
+          <li>⅓ సభ్యులు విధానసభ ఎన్నుకుంటుంది</li>
+          <li>⅓ సభ్యులు స్థానిక సంస్థలు ఎన్నుకుంటాయి</li>
+          <li>1/12 సభ్యులు - ఉపాధ్యాయులు ఎన్నుకుంటారు</li>
+          <li>1/12 సభ్యులు - పట్టభద్రులు ఎన్నుకుంటారు</li>
+          <li>⅙ సభ్యులు - గవర్నర్ నామినేట్ చేస్తారు</li>
+          <li>6 సంవత్సరాల పదవి కాలం - ⅓ 2 సంవత్సరాలకు పదవి విరమణ</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="topic-card blue">
+      <div class="card-header" onclick="toggleCard('sgb3','sgt3')">
+        <div class="card-title">
+          <div class="icon icon-blue">🏘️</div>
+          పంచాయతీ రాజ్ వ్యవస్థ (73వ సవరణ 1992) - సంపూర్ణ వివరణ
+        </div>
+        <div class="card-toggle" id="sgt3">▼</div>
+      </div>
+      <div class="card-body" id="sgb3">
+        <div class="info-box success"><h4>✅ చారిత్రక నేపథ్యం:</h4>
+        బల్వంత్ రాయ్ మెహతా కమిటీ (1957) - 3 స్థాయి వ్యవస్థ సిఫారసు. 73వ సవరణ 1992 - ఏప్రిల్ 24, 1993 నుండి అమలు. ఏప్రిల్ 24 - జాతీయ పంచాయతీ రాజ్ దినోత్సవం.</div>
+        <div class="section-heading">3 స్థాయి వ్యవస్థ:</div>
+        <table class="article-table">
+          <thead><tr><th>స్థాయి</th><th>పేరు</th><th>జనాభా</th></tr></thead>
+          <tbody>
+            <tr><td>గ్రామ స్థాయి</td><td>గ్రామ పంచాయతీ</td><td>గ్రామ స్థాయి</td></tr>
+            <tr><td>మధ్య స్థాయి</td><td>మండల పరిషత్/పంచాయతీ సమితి</td><td>బ్లాక్ స్థాయి</td></tr>
+            <tr><td>జిల్లా స్థాయి</td><td>జిల్లా పరిషత్</td><td>జిల్లా స్థాయి</td></tr>
+          </tbody>
+        </table>
+        <div class="section-heading">73వ సవరణ ముఖ్య నిబంధనలు:</div>
+        <ul class="telugu-list">
+          <li>మహిళలకు ⅓ రిజర్వేషన్ (ఆంధ్రప్రదేశ్ - 50%)</li>
+          <li>SC/ST లకు జనాభా నిష్పత్తిలో రిజర్వేషన్</li>
+          <li>5 సంవత్సరాలకు ఒకసారి ఎన్నికలు</li>
+          <li>రాష్ట్ర ఎన్నికల కమిషన్ నేత్రత్వం</li>
+          <li>రాష్ట్ర ఆర్థిక సంఘం స్థాపన</li>
+          <li>గ్రామ సభ - అత్యంత ముఖ్యమైన సంస్థ</li>
+          <li>11వ షెడ్యూల్ - 29 అంశాలు పంచాయతీలకు</li>
+        </ul>
+        <div class="section-heading">74వ సవరణ - పట్టణ స్థానిక సంస్థలు:</div>
+        <ul class="telugu-list">
+          <li>నగరపాలక సంస్థలు (Municipalities) - 3 రకాలు</li>
+          <li>12వ షెడ్యూల్ - 18 అంశాలు</li>
+          <li>వార్డు కమిటీలు నిర్బంధం (3 లక్షల పైన)</li>
+          <li>మే 1, 1993 నుండి అమలు</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ TAB 6: JUDICIARY ============ -->
+  <div id="tab6" class="section-panel">
+
+    <div class="topic-card">
+      <div class="card-header" onclick="toggleCard('jb1','jt1')">
+        <div class="card-title">
+          <div class="icon icon-saffron">⚖️</div>
+          సుప్రీం కోర్టు - సంపూర్ణ వివరణ (Art. 124-147)
+        </div>
+        <div class="card-toggle" id="jt1">▼</div>
+      </div>
+      <div class="card-body" id="jb1">
+        <div class="facts-grid">
+          <div class="fact-item"><div class="fact-label">స్థాపన</div><div class="fact-value">జనవరి 28, 1950</div></div>
+          <div class="fact-item"><div class="fact-label">ప్రధాన న్యాయమూర్తి</div><div class="fact-value">1 (CJI)</div></div>
+          <div class="fact-item"><div class="fact-label">ఇతర న్యాయమూర్తులు</div><div class="fact-value">34 (మొత్తం 34+1=35)</div></div>
+          <div class="fact-item"><div class="fact-label">పదవీ విరమణ వయసు</div><div class="fact-value">65 సంవత్సరాలు</div></div>
+          <div class="fact-item"><div class="fact-label">నియామకం</div><div class="fact-value">రాష్ట్రపతి (కొలీజియం ఆధారంగా)</div></div>
+          <div class="fact-item"><div class="fact-label">CJI జీతం</div><div class="fact-value">రూ. 2.8 లక్షలు/నెల</div></div>
+        </div>
+        <div class="section-heading">సుప్రీం కోర్టు అధికార పరిధి:</div>
+        <ul class="telugu-list">
+          <li><strong>మూలాధికార పరిధి (Original Jurisdiction - Art. 131):</strong> కేంద్రం vs రాష్ట్రాల మధ్య వివాదాలు. రెండు రాష్ట్రాల మధ్య వివాదాలు. ప్రాథమిక హక్కుల ఉల్లంఘన (Art. 32).</li>
+          <li><strong>అప్పీలు అధికార పరిధి (Appellate Jurisdiction - Art. 132-136):</strong> హైకోర్టు నిర్ణయాలపై అప్పీలు. రాజ్యాంగ వ్యాఖ్యానం అవసరమైతే. నేర కేసులలో మరణశిక్ష లేదా 10 సంవత్సరాలు పైన జైలు.</li>
+          <li><strong>సలహా అధికార పరిధి (Advisory Jurisdiction - Art. 143):</strong> రాష్ట్రపతి ప్రశ్నలపై అభిప్రాయం ఇవ్వడం. ఈ అభిప్రాయం కట్టుబాటు కాదు (Not binding).</li>
+          <li><strong>రికార్డు కోర్టు (Court of Record - Art. 129):</strong> దాని నిర్ణయాలు అన్ని కోర్టులకు కట్టుబాటు. న్యాయ ధిక్కార కేసులు విచారించే అధికారం.</li>
+        </ul>
+        <div class="section-heading">న్యాయ సమీక్ష (Judicial Review):</div>
+        <div class="info-box success"><h4>✅ న్యాయ సమీక్ష:</h4>
+        చట్టాలు మరియు ప్రభుత్వ చర్యలు రాజ్యాంగబద్ధమైనవా లేదా పరీక్షించే అధికారం. అమెరికా నుండి తీసుకున్న భావన. Art. 13 ఆధారంగా - ప్రాథమిక హక్కులకు విరుద్ధ చట్టాలు చెల్లవు. Art. 32 మరియు 226 ద్వారా అమలు.</div>
+        <div class="section-heading">ముఖ్యమైన రాజ్యాంగ కేసులు:</div>
+        <table class="article-table">
+          <thead><tr><th>కేసు</th><th>సంవత్సరం</th><th>నిర్ణయం</th></tr></thead>
+          <tbody>
+            <tr><td>A.K. గోపాలన్ కేసు</td><td>1950</td><td>Art. 21 - చట్టపరమైన విధానం మాత్రమే అవసరం (ఇది తర్వాత మారింది)</td></tr>
+            <tr><td>శంకరి ప్రసాద్ కేసు</td><td>1951</td><td>పార్లమెంట్ ప్రాథమిక హక్కులు సవరించగలదు</td></tr>
+            <tr><td>గోలక్‌నాథ్ కేసు</td><td>1967</td><td>పార్లమెంట్ ప్రాథమిక హక్కులు సవరించలేదు</td></tr>
+            <tr><td>కేశవానంద భారతి కేసు</td><td>1973</td><td>మూలనిర్మాణం సిద్ధాంతం - 13 న్యాయమూర్తులు (అతిపెద్ద బెంచ్)</td></tr>
+            <tr><td>మినర్వా మిల్స్ కేసు</td><td>1980</td><td>42వ సవరణ కొన్ని నిబంధనలు రద్దు - మూలనిర్మాణం రక్షణ</td></tr>
+            <tr><td>మేనకా గాంధీ కేసు</td><td>1978</td><td>Art. 21 - "Due Process of Law" వ్యాఖ్యానం విస్తరించింది</td></tr>
+            <tr><td>SR బొమ్మై కేసు</td><td>1994</td><td>Art. 356 - రాష్ట్రపతి పాలనపై పరిమితులు</td></tr>
+            <tr><td>పుట్టుస్వామి కేసు</td><td>2017</td><td>గోప్యత (Privacy) ప్రాథమిక హక్కు</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="topic-card green">
+      <div class="card-header" onclick="toggleCard('jb2','jt2')">
+        <div class="card-title">
+          <div class="icon icon-green">🏛️</div>
+          హైకోర్టు - సంపూర్ణ వివరణ (Art. 214-231)
+        </div>
+        <div class="card-toggle" id="jt2">▼</div>
+      </div>
+      <div class="card-body" id="jb2">
+        <div class="facts-grid">
+          <div class="fact-item"><div class="fact-label">హైకోర్టులు సంఖ్య</div><div class="fact-value">25</div></div>
+          <div class="fact-item"><div class="fact-label">పదవీ విరమణ</div><div class="fact-value">62 సంవత్సరాలు</div></div>
+          <div class="fact-item"><div class="fact-label">చీఫ్ జస్టిస్ నియామకం</div><div class="fact-value">రాష్ట్రపతి (CJI + గవర్నర్ సంప్రదించి)</div></div>
+          <div class="fact-item"><div class="fact-label">ఇతర న్యాయమూర్తులు</div><div class="fact-value">రాష్ట్రపతి (CJI + సంబంధిత హైకోర్టు CJ)</div></div>
+        </div>
+        <ul class="telugu-list">
+          <li><strong>మూలాధికార పరిధి:</strong> కంపెనీ చట్టం, వివాహ వివాదాలు, ఆదాయ పన్ను</li>
+          <li><strong>అప్పీలు:</strong> జిల్లా కోర్టుల నిర్ణయాలపై</li>
+          <li><strong>రిట్ అధికారం (Art. 226):</strong> ప్రాథమిక హక్కులు + ఇతర అంశాలు - సుప్రీం కోర్టు కంటే విస్తృతం</li>
+          <li><strong>పర్యవేక్షణ:</strong> దిగువ కోర్టులపై పర్యవేక్షణ</li>
+          <li><strong>సర్టిఫికెట్:</strong> సుప్రీం కోర్టుకు అప్పీలుకు సర్టిఫికెట్ ఇవ్వడం</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="topic-card blue">
+      <div class="card-header" onclick="toggleCard('jb3','jt3')">
+        <div class="card-title">
+          <div class="icon icon-blue">🧑‍⚖️</div>
+          ముఖ్య రాజ్యాంగ సంస్థలు
+        </div>
+        <div class="card-toggle" id="jt3">▼</div>
+      </div>
+      <div class="card-body" id="jb3">
+        <table class="article-table">
+          <thead><tr><th>సంస్థ</th><th>ఆర్టికల్</th><th>ముఖ్య విషయాలు</th><th>పదవీ కాలం</th></tr></thead>
+          <tbody>
+            <tr><td><strong>CAG</strong> (కంప్ట్రోలర్ & ఆడిటర్ జనరల్)</td><td>Art. 148</td><td>కేంద్ర-రాష్ట్ర ఆర్థిక లెక్కలు ఆడిట్. రాష్ట్రపతి నియమిస్తారు. 65 సంవత్సరాలు.</td><td>6 సంవత్సరాలు (65 వరకు)</td></tr>
+            <tr><td><strong>UPSC</strong> (కేంద్ర లోక్ సేవా సంఘం)</td><td>Art. 315</td><td>కేంద్ర సర్వీసులు నియామకాలు. పరీక్షలు నిర్వహణ. చైర్మన్ + 9 సభ్యులు.</td><td>6 సంవత్సరాలు (65 వరకు)</td></tr>
+            <tr><td><strong>APSC</strong> (రాష్ట్ర లోక్ సేవా సంఘం)</td><td>Art. 315</td><td>రాష్ట్ర సర్వీసులు నియామకాలు. గవర్నర్ నియమిస్తారు.</td><td>6 సంవత్సరాలు (62 వరకు)</td></tr>
+            <tr><td><strong>Election Commission</strong></td><td>Art. 324</td><td>ఎన్నికలు నిర్వహణ. CEC + 2 ఇతర కమిషనర్లు (1993 నుండి). స్వతంత్ర సంస్థ.</td><td>6 సంవత్సరాలు (65 వరకు)</td></tr>
+            <tr><td><strong>Finance Commission</strong></td><td>Art. 280</td><td>పన్ను పంపకం సిఫారసు. 5 సంవత్సరాలకు ఒకసారి. 16వ ఆర్థిక సంఘం - ప్రస్తుతం.</td><td>5 సంవత్సరాలు</td></tr>
+            <tr><td><strong>NHRC</strong> (మానవ హక్కుల సంఘం)</td><td>PHRA 1993</td><td>మానవ హక్కుల ఉల్లంఘన విచారణ. రిటైర్డ్ CJI చైర్మన్.</td><td>5 సంవత్సరాలు (70 వరకు)</td></tr>
+            <tr><td><strong>Attorney General</strong></td><td>Art. 76</td><td>కేంద్ర ప్రభుత్వ న్యాయ సలహాదారు. సర్వోన్నత న్యాయస్థానంలో వాదన.</td><td>రాష్ట్రపతి అభీష్టం వరకు</td></tr>
+            <tr><td><strong>Advocate General</strong></td><td>Art. 165</td><td>రాష్ట్ర ప్రభుత్వ న్యాయ సలహాదారు. గవర్నర్ నియమిస్తారు.</td><td>గవర్నర్ అభీష్టం వరకు</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ TAB 7: ELECTIONS ============ -->
+  <div id="tab7" class="section-panel">
+
+    <div class="topic-card">
+      <div class="card-header" onclick="toggleCard('eb1','et1')">
+        <div class="card-title">
+          <div class="icon icon-saffron">🗳️</div>
+          ఎన్నికల వ్యవస్థ - సంపూర్ణ వివరణ
+        </div>
+        <div class="card-toggle" id="et1">▼</div>
+      </div>
+      <div class="card-body" id="eb1">
+        <div class="section-heading">ఎన్నికల సంఘం (Art. 324)</div>
+        <div class="facts-grid">
+          <div class="fact-item"><div class="fact-label">స్థాపన</div><div class="fact-value">జనవరి 25, 1950</div></div>
+          <div class="fact-item"><div class="fact-label">జాతీయ ఓటర్ల దినోత్సవం</div><div class="fact-value">జనవరి 25</div></div>
+          <div class="fact-item"><div class="fact-label">ప్రస్తుత CEC</div><div class="fact-value">రాజీవ్ కుమార్</div></div>
+          <div class="fact-item"><div class="fact-label">CEC తొలగింపు</div><div class="fact-value">సుప్రీం కోర్టు న్యాయమూర్తి మాదిరి</div></div>
+          <div class="fact-item"><div class="fact-label">ఇతర కమిషనర్లు తొలగింపు</div><div class="fact-value">CEC సిఫారసుపై</div></div>
+          <div class="fact-item"><div class="fact-label">పదవి కాలం</div><div class="fact-value">6 సంవత్సరాలు లేదా 65 వయసు</td></tr></div></div>
+        </div>
+        <div class="section-heading">ఓటు హక్కు (Art. 326)</div>
+        <ul class="telugu-list">
+          <li>18 సంవత్సరాలు పూర్తైన ప్రతి భారత పౌరుడికీ ఓటు హక్కు</li>
+          <li>61వ సవరణ 1989 - 21 సంవత్సరాల నుండి 18 సంవత్సరాలకు తగ్గించారు</li>
+          <li>నేరస్తులు, వికలాంగులు, విదేశంలో ఉన్నవారికి పరిమితులు</li>
+        </ul>
+        <div class="section-heading">ఎన్నికల ప్రక్రియ</div>
+        <table class="article-table">
+          <thead><tr><th>పదవి</th><th>ఎన్నిక పద్ధతి</th><th>ఓటు వేసేవారు</th></tr></thead>
+          <tbody>
+            <tr><td>రాష్ట్రపతి</td><td>పరోక్ష - STV + PR</td><td>పార్లమెంట్ + రాష్ట్ర శాసనసభల నిర్వాచిత సభ్యులు</td></tr>
+            <tr><td>ఉపరాష్ట్రపతి</td><td>పరోక్ష - STV + PR</td><td>పార్లమెంట్ ఉభయ సభల సభ్యులు (నామినేటెడ్ సహా)</td></tr>
+            <tr><td>లోక్‌సభ</td><td>ప్రత్యక్ష - FPTP</td><td>నియోజకవర్గ ఓటర్లు</td></tr>
+            <tr><td>రాజ్యసభ</td><td>పరోక్ష - STV + PR</td><td>రాష్ట్ర శాసనసభ నిర్వాచిత సభ్యులు</td></tr>
+            <tr><td>విధానసభ</td><td>ప్రత్యక్ష - FPTP</td><td>నియోజకవర్గ ఓటర్లు</td></tr>
+            <tr><td>విధానపరిషత్</td><td>పరోక్ష - STV + PR</td><td>స్థానిక సంస్థలు, ఉపాధ్యాయులు, పట్టభద్రులు, విధానసభ</td></tr>
+          </tbody>
+        </table>
+        <div class="info-box warning"><h4>⚠️ FPTP vs STV:</h4>
+        FPTP (First Past The Post) - ఎక్కువ ఓట్లు వచ్చినవారు గెలుస్తారు - లోక్‌సభ, విధానసభ.
+        STV (Single Transferable Vote) - ప్రాధాన్యత ఆధారంగా బదిలీ చేయబడే ఓట్లు - రాష్ట్రపతి, ఉపరాష్ట్రపతి, రాజ్యసభ.</div>
+      </div>
+    </div>
+
+    <div class="topic-card green">
+      <div class="card-header" onclick="toggleCard('eb2','et2')">
+        <div class="card-title">
+          <div class="icon icon-green">📋</div>
+          ఎన్నికల చట్టాలు మరియు కమిషన్ అధికారాలు
+        </div>
+        <div class="card-toggle" id="et2">▼</div>
+      </div>
+      <div class="card-body" id="eb2">
+        <div class="section-heading">ముఖ్య ఎన్నికల చట్టాలు:</div>
+        <ul class="telugu-list">
+          <li><strong>ప్రజా ప్రాతినిధ్య చట్టం 1950:</strong> ఓటర్ నమోదు, నియోజకవర్గాల గురించి</li>
+          <li><strong>ప్రజా ప్రాతినిధ్య చట్టం 1951:</strong> ఎన్నికల నిర్వహణ, అభ్యర్థుల అర్హతలు, ఫలితాల ప్రకటన</li>
+          <li><strong>RPA 1951 Sec 8:</strong> నేరస్తులకు అనర్హత - 2 సంవత్సరాలు పైన జైలు శిక్ష</li>
+          <li><strong>పార్టీ ఫిరాయింపు నిషేధ చట్టం (52వ సవరణ 1985 + 91వ సవరణ 2003):</strong> 10వ షెడ్యూల్ - అర్హత కోల్పోవడం</li>
+        </ul>
+        <div class="section-heading">ఎన్నికల కమిషన్ అధికారాలు:</div>
+        <ul class="telugu-list">
+          <li>ఎన్నికల షెడ్యూల్ నిర్ణయించడం</li>
+          <li>మోడల్ కోడ్ ఆఫ్ కండక్ట్ అమలు</li>
+          <li>పార్టీ గుర్తుల కేటాయింపు - జాతీయ పార్టీ, రాష్ట్ర పార్టీ</li>
+          <li>అభ్యర్థుల చెల్లుబాటు, అనర్హత నిర్ణయం</li>
+          <li>ఓటర్ల జాబితా తయారీ</li>
+          <li>మీడియా అధికారాలు</li>
+        </ul>
+        <div class="info-box danger"><h4>📌 జాతీయ పార్టీ అర్హతలు (ECI నిబంధనలు):</h4>
+        3 రాష్ట్రాలలో కనీసం 6% ఓట్లు + 4 లోక్‌సభ సీట్లు (లేదా) 4 రాష్ట్రాలలో 6% ఓట్లు (లేదా) 2% లోక్‌సభ సీట్లు - 3 రాష్ట్రాలలో కలసి.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ TAB 8: AMENDMENTS ============ -->
+  <div id="tab8" class="section-panel">
+
+    <div class="topic-card">
+      <div class="card-header" onclick="toggleCard('ab1','at1')">
+        <div class="card-title">
+          <div class="icon icon-saffron">🔧</div>
+          రాజ్యాంగ సవరణ - Art. 368 - సంపూర్ణ వివరణ
+        </div>
+        <div class="card-toggle" id="at1">▼</div>
+      </div>
+      <div class="card-body" id="ab1">
+        <div class="section-heading">సవరణ పద్ధతులు:</div>
+        <table class="article-table">
+          <thead><tr><th>పద్ధతి</th><th>ఎందుకు</th><th>ఉదాహరణ</th></tr></thead>
+          <tbody>
+            <tr><td><strong>సాధారణ మెజారిటీ</strong></td><td>కొన్ని నిబంధనలు - Art. 368 పరిధికి వెలుపల</td><td>కొత్త రాష్ట్రాల చేర్పు, పార్లమెంట్ సీట్ల తగ్గింపు</td></tr>
+            <tr><td><strong>ప్రత్యేక మెజారిటీ</strong></td><td>సభ మొత్తం సభ్యుల మెజారిటీ + హాజరైన మరియు ఓటు వేసిన ⅔ మెజారిటీ</td><td>చాలా ఆర్టికల్స్</td></tr>
+            <tr><td><strong>ప్రత్యేక మెజారిటీ + రాష్ట్రాల ఆమోదం</strong></td><td>½ కంటే ఎక్కువ రాష్ట్రాల శాసనసభల ఆమోదం</td><td>కేంద్ర-రాష్ట్ర అధికారాలు, ప్రాతినిధ్యం, 5వ,6వ షెడ్యూళ్ళు, Art. 368</td></tr>
+          </tbody>
+        </table>
+        <div class="info-box warning"><h4>⚠️ పార్లమెంట్ రాజ్యాంగ సవరణ పరిమితులు:</h4>
+        కేశవానంద భారతి కేసు 1973 - "మూలనిర్మాణం" (Basic Structure) మార్చలేరు. మూల నిర్మాణంలో: సర్వసత్తాకత, ప్రజాస్వామ్యం, లౌకికత్వం, సమాఖ్య స్వభావం, న్యాయ సమీక్ష, ప్రాథమిక హక్కులు.</div>
+      </div>
+    </div>
+
+    <div class="topic-card green">
+      <div class="card-header" onclick="toggleCard('ab2','at2')">
+        <div class="card-title">
+          <div class="icon icon-green">📜</div>
+          ముఖ్యమైన రాజ్యాంగ సవరణలు - పూర్తి జాబితా
+        </div>
+        <div class="card-toggle" id="at2">▼</div>
+      </div>
+      <div class="card-body" id="ab2">
+        <table class="article-table">
+          <thead><tr><th>సవరణ</th><th>సంవత్సరం</th><th>ముఖ్య మార్పు</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1వ సవరణ</strong></td><td>1951</td><td>9వ షెడ్యూల్ చేర్పు (భూసంస్కరణ చట్టాలు రక్షణకు). Art. 15(4), 19(2) మార్పు.</td></tr>
+            <tr><td><strong>7వ సవరణ</strong></td><td>1956</td><td>రాష్ట్రాల పునర్వ్యవస్థీకరణ (భాష ఆధారంగా). కేంద్రపాలిత ప్రాంతాలు.</td></tr>
+            <tr><td><strong>24వ సవరణ</strong></td><td>1971</td><td>గోలక్‌నాథ్ నిర్ణయం రద్దు - పార్లమెంట్ ప్రాథమిక హక్కులు సవరించగలదు.</td></tr>
+            <tr><td><strong>42వ సవరణ</strong></td><td>1976</td><td>"Mini Constitution" - ప్రాథమిక విధులు, DPSP లో చేర్పులు, "Socialist, Secular" ప్రవేశికలో.</td></tr>
+            <tr><td><strong>44వ సవరణ</strong></td><td>1978</td><td>ఆస్తి హక్కు తొలగింపు (Art. 31). "Internal Disturbance" → "Armed Rebellion". Art. 20,21 ను అత్యవసర కాలంలోనూ suspend చేయలేరు.</td></tr>
+            <tr><td><strong>52వ సవరణ</strong></td><td>1985</td><td>10వ షెడ్యూల్ - పార్టీ ఫిరాయింపు నిరోధక చట్టం.</td></tr>
+            <tr><td><strong>61వ సవరణ</strong></td><td>1989</td><td>ఓటు హక్కు వయసు 21 నుండి 18 కు తగ్గింపు.</td></tr>
+            <tr><td><strong>73వ సవరణ</strong></td><td>1992</td><td>పంచాయతీ రాజ్ (11వ షెడ్యూల్). ఏప్రిల్ 24, 1993 నుండి అమలు.</td></tr>
+            <tr><td><strong>74వ సవరణ</strong></td><td>1992</td><td>నగర స్థానిక సంస్థలు (12వ షెడ్యూల్). మే 1, 1993 నుండి అమలు.</td></tr>
+            <tr><td><strong>86వ సవరణ</strong></td><td>2002</td><td>Art. 21A - 6-14 ఏళ్ళ పిల్లలకు ఉచిత నిర్బంధ విద్య. 11వ ప్రాథమిక విధి చేర్పు.</td></tr>
+            <tr><td><strong>91వ సవరణ</strong></td><td>2003</td><td>మంత్రి మండలి 15% పరిమితి. పార్టీ ఫిరాయింపు నిబంధనలు బలోపేతం.</td></tr>
+            <tr><td><strong>93వ సవరణ</strong></td><td>2005</td><td>OBC లకు ప్రైవేటు విద్యా సంస్థలలో రిజర్వేషన్లు.</td></tr>
+            <tr><td><strong>97వ సవరణ</strong></td><td>2011</td><td>సహకార సంఘాల (Cooperatives) హక్కు - Art. 43B, భాగం IXB.</td></tr>
+            <tr><td><strong>100వ సవరణ</strong></td><td>2015</td><td>భారత్-బంగ్లాదేశ్ భూ సరిహద్దు ఒప్పందం.</td></tr>
+            <tr><td><strong>101వ సవరణ</strong></td><td>2016</td><td>GST (వస్తు సేవల పన్ను) అమలు - జూలై 1, 2017.</td></tr>
+            <tr><td><strong>103వ సవరణ</strong></td><td>2019</td><td>EWS (ఆర్థికంగా వెనుకబడిన వర్గాలు) కి 10% రిజర్వేషన్.</td></tr>
+            <tr><td><strong>104వ సవరణ</strong></td><td>2020</td><td>SC/ST రిజర్వేషన్లు 10 సంవత్సరాలు పొడిగింపు (2030 వరకు). ఆంగ్లో-ఇండియన్ నామినేషన్ రద్దు.</td></tr>
+            <tr><td><strong>105వ సవరణ</strong></td><td>2021</td><td>రాష్ట్రాలకు OBC జాబితా నిర్ణయించే అధికారం తిరిగి ఇవ్వడం.</td></tr>
+          </tbody>
+        </table>
+        <div class="exam-tip">అత్యంత ఎక్కువ సవరణ: 42వ సవరణ 1976 (Mini Constitution). ప్రస్తుత సవరణ సంఖ్య: 105+. 100వ సవరణ - భారత్-బంగ్లాదేశ్ సరిహద్దు. పరీక్షలో తరచుగా అడిగేవి: 1, 42, 44, 52, 61, 73, 74, 86, 91, 101, 103వ సవరణలు.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ TAB 9: QUIZ ============ -->
+  <div id="tab9" class="section-panel">
+    <div style="text-align:center;margin-bottom:24px;">
+      <h2 style="color:white;font-size:1.4rem;">🎯 AP SI పరీక్ష ప్రాక్టీస్ Quiz</h2>
+      <p style="color:rgba(255,255,255,0.7);font-size:0.9rem;">రాజ్యాంగ ప్రశ్నలు - మీ జ్ఞానాన్ని పరీక్షించుకోండి</p>
+    </div>
+    <div id="quizArea"></div>
+    <button class="quiz-btn" onclick="loadQuiz()">🔄 కొత్త ప్రశ్నలు లోడ్ చేయండి</button>
+    <div id="quizScore" style="text-align:center;color:var(--gold);font-size:1.1rem;font-weight:700;margin-top:12px;display:none;"></div>
+  </div>
+
+</div>
+
+<!-- SCROLL TOP -->
+<button class="scroll-top" id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// Tab switching
+function showTab(tabId, btn) {
+  document.querySelectorAll('.section-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(tabId).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top: document.querySelector('.nav-tabs').offsetTop - 10, behavior: 'smooth'});
+}
+
+// Card toggle
+function toggleCard(bodyId, toggleId) {
+  const body = document.getElementById(bodyId);
+  const toggle = document.getElementById(toggleId);
+  if (body && toggle) {
+    body.classList.toggle('open');
+    toggle.classList.toggle('open');
+  }
+}
+
+function openCard(cardId) {
+  const card = document.getElementById(cardId);
+  if (card) {
+    card.scrollIntoView({behavior:'smooth', block:'start'});
+    // Find the body inside this card and open it
+    const body = card.querySelector('.card-body');
+    const toggle = card.querySelector('.card-toggle');
+    if (body && !body.classList.contains('open')) {
+      body.classList.add('open');
+      if(toggle) toggle.classList.add('open');
+    }
+  }
+}
+
+// Progress tracking
+function toggleProgress(el, id) {
+  el.classList.toggle('done');
+  el.querySelector('.pcheck').textContent = el.classList.contains('done') ? '✅' : '☐';
+  updateProgress();
+}
+
+function updateProgress() {
+  const done = document.querySelectorAll('.progress-item.done').length;
+  const total = document.querySelectorAll('.progress-item').length;
+  const pct = Math.round((done/total)*100);
+  document.getElementById('progressFill').style.width = pct + '%';
+  document.getElementById('progressText').textContent = done + '/' + total + ' అంశాలు పూర్తయ్యాయి (' + pct + '%)';
+}
+
+// Search
+function handleSearch(val) {
+  const main = document.getElementById('mainContent');
+  if (!val.trim()) {
+    // Restore all
+    document.querySelectorAll('.topic-card').forEach(c => c.style.display = '');
+    return;
+  }
+  const v = val.toLowerCase();
+  document.querySelectorAll('.topic-card').forEach(card => {
+    const txt = card.textContent.toLowerCase();
+    card.style.display = txt.includes(v) ? '' : 'none';
+  });
+}
+
+// Scroll top
+window.addEventListener('scroll', function() {
+  const btn = document.getElementById('scrollTopBtn');
+  btn.classList.toggle('visible', window.scrollY > 400);
+});
+
+// QUIZ DATA
+const quizData = [
+  {q:"భారత రాజ్యాంగ ముసాయిదా కమిటీకి అధ్యక్షుడు ఎవరు?", opts:["జవహర్‌లాల్ నెహ్రూ","డాక్టర్ రాజేంద్ర ప్రసాద్","డాక్టర్ బి.ఆర్. అంబేద్కర్","అల్లాడి కృష్ణస్వామి అయ్యర్"], ans:2, exp:"డాక్టర్ బి.ఆర్. అంబేద్కర్ ముసాయిదా కమిటీకి అధ్యక్షుడు - ఆయనను 'భారత రాజ్యాంగ శిల్పి' అంటారు."},
+  {q:"భారత రాజ్యాంగం ఎప్పుడు అమలులోకి వచ్చింది?", opts:["నవంబర్ 26, 1949","జనవరి 26, 1950","ఆగస్టు 15, 1947","జనవరి 26, 1949"], ans:1, exp:"జనవరి 26, 1950 - అందుకే ఆ రోజుని గణతంత్ర దినోత్సవంగా జరుపుకుంటాం."},
+  {q:"ప్రవేశికలో 'సమాజవాద' మరియు 'లౌకిక' పదాలు ఏ సవరణ ద్వారా చేర్చారు?", opts:["44వ సవరణ","42వ సవరణ","52వ సవరణ","86వ సవరణ"], ans:1, exp:"42వ సవరణ 1976 - ఇందిరా గాంధీ ప్రభుత్వంలో అత్యవసర పాలన కాలంలో. దీన్ని 'Mini Constitution' అంటారు."},
+  {q:"ఆర్టికల్ 21A ప్రకారం ఉచిత నిర్బంధ విద్య ఏ వయసు పిల్లలకు?", opts:["5-14 సంవత్సరాలు","6-14 సంవత్సరాలు","6-16 సంవత్సరాలు","5-16 సంవత్సరాలు"], ans:1, exp:"ఆర్టికల్ 21A - 86వ సవరణ 2002 ద్వారా చేర్చారు - 6-14 సంవత్సరాల పిల్లలకు ఉచిత నిర్బంధ విద్య."},
+  {q:"'అంటరానితనం' నిర్మూలించిన ఆర్టికల్ ఏది?", opts:["ఆర్టికల్ 14","ఆర్టికల్ 15","ఆర్టికల్ 17","ఆర్టికల్ 18"], ans:2, exp:"ఆర్టికల్ 17 - అంటరానితనాన్ని పూర్తిగా నిషేధించింది. ఇది నేరంగా పరిగణించబడుతుంది."},
+  {q:"హాబియస్ కార్పస్ రిట్ ఏ సందర్భంలో వేస్తారు?", opts:["అధికారి విధి నిర్వహించనప్పుడు","చట్టవిరుద్ధ నిర్బంధం నుండి విముక్తికి","దిగువ కోర్టు తప్పు నిర్ణయం తీసుకుంటే","పదవిలో ఉన్న వ్యక్తికి అర్హత లేనప్పుడు"], ans:1, exp:"హాబియస్ కార్పస్ = 'శరీరాన్ని సమర్పించు' - చట్టవిరుద్ధ నిర్బంధం నుండి విముక్తికి."},
+  {q:"పంచాయతీ రాజ్ వ్యవస్థ ఏ సవరణ ద్వారా రాజ్యాంగబద్ధం అయింది?", opts:["72వ సవరణ","73వ సవరణ","74వ సవరణ","75వ సవరణ"], ans:1, exp:"73వ సవరణ 1992 - ఏప్రిల్ 24, 1993 నుండి అమలు. 11వ షెడ్యూల్ (29 అంశాలు)."},
+  {q:"రాజ్యసభ అధ్యక్షుడు ఎవరు?", opts:["స్పీకర్","ప్రధాన మంత్రి","ఉపరాష్ట్రపతి","రాష్ట్రపతి"], ans:2, exp:"ఉపరాష్ట్రపతి - పదవి అధికారంగా రాజ్యసభ చైర్మన్. ఉపరాష్ట్రపతిని ఎన్నుకునే ఎలెక్టోరల్ కాలేజ్‌లో పార్లమెంట్ ఉభయ సభల సభ్యులుంటారు."},
+  {q:"ఓటు హక్కు వయసు 21 నుండి 18 కు ఏ సవరణ ద్వారా మారింది?", opts:["58వ సవరణ","60వ సవరణ","61వ సవరణ","65వ సవరణ"], ans:2, exp:"61వ సవరణ 1989 - రాజీవ్ గాంధీ ప్రభుత్వం ఓటు హక్కు వయసు 21 నుండి 18 కు తగ్గించింది."},
+  {q:"భారత రాజ్యాంగ సభ అధ్యక్షుడు ఎవరు?", opts:["బి.ఆర్. అంబేద్కర్","జవహర్‌లాల్ నెహ్రూ","డాక్టర్ రాజేంద్ర ప్రసాద్","సర్దార్ పటేల్"], ans:2, exp:"డాక్టర్ రాజేంద్ర ప్రసాద్ రాజ్యాంగ సభకు అధ్యక్షుడు. అంబేద్కర్ ముసాయిదా కమిటీ అధ్యక్షుడు."},
+  {q:"'కేశవానంద భారతి కేసు' ఏ సంవత్సరంలో జరిగింది?", opts:["1970","1971","1973","1975"], ans:2, exp:"1973 - 13 మంది న్యాయమూర్తులతో అతిపెద్ద బెంచ్. 'మూలనిర్మాణం' (Basic Structure) సిద్ధాంతం స్థాపించబడింది."},
+  {q:"ఆర్టికల్ 32 గురించి అంబేద్కర్ ఏమన్నారు?", opts:["'రాజ్యాంగ గుండె'","'రాజ్యాంగ ఆత్మ'","'హక్కుల హృదయం'","'రాజ్యాంగ పునాది'"], ans:2, exp:"అంబేద్కర్ Art. 32 ని 'హక్కుల హృదయం మరియు ఆత్మ' అన్నారు. ఇది ప్రాథమిక హక్కు - సుప్రీం కోర్టుకు వెళ్ళే హక్కు."},
+  {q:"నిర్దేశక సూత్రాలు ఏ దేశం నుండి తీసుకున్నారు?", opts:["బ్రిటన్","అమెరికా","అయర్లాండ్","ఆస్ట్రేలియా"], ans:2, exp:"అయర్లాండ్ రాజ్యాంగం నుండి నిర్దేశక సూత్రాలు తీసుకున్నారు."},
+  {q:"రాష్ట్రపతి పాలన ఏ ఆర్టికల్ ప్రకారం విధించబడుతుంది?", opts:["ఆర్టికల్ 352","ఆర్టికల్ 356","ఆర్టికల్ 358","ఆర్టికల్ 360"], ans:1, exp:"ఆర్టికల్ 356 - రాష్ట్రంలో రాజ్యాంగ వ్యవస్థ విఫలమైనప్పుడు. గరిష్ఠంగా 3 సంవత్సరాలు."},
+  {q:"7వ షెడ్యూల్‌లో కేంద్ర జాబితాలో ఎన్ని అంశాలు ఉన్నాయి?", opts:["66","97","47","52"], ans:1, exp:"కేంద్ర జాబితా - 97 అంశాలు, రాష్ట్ర జాబితా - 66 అంశాలు, ఉమ్మడి జాబితా - 47 అంశాలు."},
+  {q:"GST రాజ్యాంగ సవరణ ఏది?", opts:["99వ సవరణ","100వ సవరణ","101వ సవరణ","102వ సవరణ"], ans:2, exp:"101వ సవరణ 2016 - వస్తు సేవల పన్ను (GST) అమలు - జూలై 1, 2017 నుండి."},
+  {q:"'ఏకరీతి పౌర స్మృతి' ఏ ఆర్టికల్ నిర్దేశక సూత్రం?", opts:["ఆర్టికల్ 42","ఆర్టికల్ 44","ఆర్టికల్ 45","ఆర్టికల్ 46"], ans:1, exp:"ఆర్టికల్ 44 - ఏకరీతి పౌర స్మృతి (UCC) - నిర్దేశక సూత్రం. ఇంకా అమలు కాలేదు."},
+  {q:"ఆస్తి హక్కు ప్రాథమిక హక్కు నుండి ఏ సవరణ ద్వారా తొలగించారు?", opts:["42వ సవరణ","43వ సవరణ","44వ సవరణ","45వ సవరణ"], ans:2, exp:"44వ సవరణ 1978 (జనతా ప్రభుత్వం) - ఆస్తి హక్కు Art. 31 తొలగించి Art. 300A కింద చట్టపరమైన హక్కుగా మాత్రమే ఉంది."},
+  {q:"రాజ్యసభ ఎన్ని సంవత్సరాలకు శాశ్వత సభ?", opts:["2","4","6","స్థాయీ సభ - రద్దు కాదు"], ans:3, exp:"రాజ్యసభ శాశ్వత సభ (Permanent House) - రద్దు చేయబడదు. ⅓ సభ్యులు ప్రతి 2 సంవత్సరాలకు పదవి విరమిస్తారు."},
+  {q:"ప్రాథమిక విధులు రాజ్యాంగంలో ఏ షెడ్యూల్/ఆర్టికల్?", opts:["Art. 51 - భాగం 4","Art. 51A - భాగం 4A","Art. 52 - భాగం 5","Art. 50 - భాగం 4"], ans:1, exp:"Art. 51A - భాగం 4A - 42వ సవరణ 1976 ద్వారా చేర్చారు. ప్రస్తుతం 11 ప్రాథమిక విధులు."}
+];
+
+let currentQuestions = [];
+let answered = 0;
+let correct = 0;
+
+function loadQuiz() {
+  answered = 0; correct = 0;
+  document.getElementById('quizScore').style.display = 'none';
+  // Shuffle and pick 5
+  const shuffled = [...quizData].sort(() => Math.random() - 0.5).slice(0, 5);
+  currentQuestions = shuffled;
+  renderQuiz(shuffled);
+}
+
+function renderQuiz(qs) {
+  const area = document.getElementById('quizArea');
+  area.innerHTML = qs.map((q, i) => `
+    <div class="quiz-container" id="qbox${i}">
+      <div class="quiz-question">ప్రశ్న ${i+1}: ${q.q}</div>
+      <div class="quiz-options" id="opts${i}">
+        ${q.opts.map((o, j) => `<button class="quiz-option" onclick="checkAnswer(${i},${j})">${String.fromCharCode(65+j)}) ${o}</button>`).join('')}
+      </div>
+      <div id="exp${i}" style="display:none;background:rgba(255,255,255,0.1);border-radius:8px;padding:10px;margin-top:10px;font-size:0.88rem;line-height:1.6;"></div>
+    </div>
+  `).join('');
+}
+
+function checkAnswer(qIdx, optIdx) {
+  const q = currentQuestions[qIdx];
+  const optBtns = document.querySelectorAll(`#opts${qIdx} .quiz-option`);
+  optBtns.forEach(b => b.disabled = true);
+  
+  const isCorrect = optIdx === q.ans;
+  optBtns[q.ans].classList.add('correct');
+  if (!isCorrect) optBtns[optIdx].classList.add('wrong');
+  
+  answered++;
+  if (isCorrect) correct++;
+  
+  const expEl = document.getElementById(`exp${qIdx}`);
+  expEl.style.display = 'block';
+  expEl.innerHTML = `<strong>${isCorrect ? '✅ సరైన సమాధానం!' : '❌ తప్పు సమాధానం!'}</strong> ${q.exp}`;
+  
+  if (answered === currentQuestions.length) {
+    const scoreEl = document.getElementById('quizScore');
+    scoreEl.style.display = 'block';
+    const pct = Math.round((correct/currentQuestions.length)*100);
+    scoreEl.innerHTML = `🏆 మీరు ${correct}/${currentQuestions.length} (${pct}%) సరైన సమాధానాలు ఇచ్చారు! ${pct >= 80 ? '🌟 అద్భుతం!' : pct >= 60 ? '👍 బాగుంది!' : '📖 మరింత చదవండి!'}`;
+  }
+}
+
+// Auto-load quiz
+loadQuiz();
+</script>
+
+</body>
+</html>
